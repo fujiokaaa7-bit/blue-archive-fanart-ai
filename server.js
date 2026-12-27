@@ -96,7 +96,7 @@ app.post("/api/edit",async(req,res)=>{
 });
 app.post("/api/upscale",async(req,res)=>{
   const {image}=req.body||{};
-  const match=typeof image==="string" && image.match(/^data:(image\\/(?:png|jpeg|webp));base64,(.+)$/);
+  const match = typeof image === "string" && image.match(/^data:(image[/](?:png|jpeg|webp));base64,(.+)$/);
   if(!match) return res.status(400).json({error:"PNG/JPEG/WEBP画像データが必要です"});
   if(!process.env.REPLICATE_API_TOKEN) return res.status(503).json({error:"REPLICATE_API_TOKEN が未設定です"});
   try{
