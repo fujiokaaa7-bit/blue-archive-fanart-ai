@@ -1,6 +1,6 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Blue Archive FanArt AI v0.3</title><style>
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Blue Archive FanArt AI v0.5.1</title><style>
 :root{--ink:#203650;--muted:#71869b;--blue:#398fe0;--line:#dfeaf4;--bg:#f3f8fd}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,"Noto Sans JP",sans-serif}header{height:64px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 max(calc((100vw - 1120px)/2),22px)}.brand{font-weight:850;letter-spacing:.08em;color:#2e5679}.brand b{color:var(--blue)}.tag{font-size:10px;letter-spacing:.16em;color:#8aa0b5;font-weight:800}main{max-width:1120px;margin:28px auto;padding:0 20px}.hero{padding:30px 38px;border:1px solid #d8eafa;border-radius:22px;background:linear-gradient(115deg,#e5f3ff,#f8fbff 65%,#e8f5ff)}.kicker{font-size:10px;letter-spacing:.2em;color:#448fd3;font-weight:850}.hero h1{font-size:clamp(28px,4vw,42px);line-height:1.3;margin:10px 0}.hero em{font-style:normal;color:#418ed9}.hero p{font-size:13px;color:var(--muted)}.layout{display:grid;grid-template-columns:1.05fr .95fr;gap:18px;margin-top:20px}.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 8px 25px #244b6908}.head{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}.head h2{font-size:17px;margin:0}.step{font-size:10px;color:#438ed3;background:#eaf5ff;padding:6px 9px;border-radius:8px;margin-right:9px}.sub{font-size:10px;color:#8ca0b2;letter-spacing:.14em;font-weight:800}label{display:block;margin:0 0 14px}label>span{display:block;font-size:12px;font-weight:750;margin-bottom:7px}input,select,textarea{width:100%;border:1px solid #dce7f0;border-radius:9px;background:#fbfdff;padding:11px 12px;color:#304b65;font:13px system-ui}textarea{resize:vertical;line-height:1.6}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.btn{border:0;border-radius:10px;padding:12px 16px;font-weight:750;cursor:pointer;font-size:12px}.primary{background:linear-gradient(100deg,#398bdc,#67b4ed);color:white}.soft{background:#eef4f9;color:#637e98}.primary:disabled{opacity:.45;cursor:not-allowed}.actions{display:flex;gap:9px}.preview{min-height:240px;border-radius:14px;background:radial-gradient(circle at 50% 40%,#fff,#eff8ff 48%,#dceeff);border:1px solid #e0eefb;display:grid;place-items:center;overflow:hidden}.preview img{width:100%;height:100%;object-fit:contain;max-height:540px}.placeholder{text-align:center;color:#70a5d4;font-weight:850;letter-spacing:.12em}.status{font-size:10px;color:#8399ad;margin:12px 0}.rowtitle{display:flex;justify-content:space-between;align-items:center;font-size:12px;margin:12px 0 8px}.copy{border:0;border-radius:7px;padding:7px 10px;background:#edf6ff;color:#3989d2;font-size:10px;font-weight:800;cursor:pointer}.output{min-height:130px;background:#f8fbfe;font-size:11px}.wide{width:100%;margin-top:10px}.note{font-size:10px;color:#8b9eaf;line-height:1.65}.result-actions{display:flex;gap:8px}.result-actions button{flex:1}.admin{margin-top:18px;background:#f8fbff;border:1px solid var(--line);border-radius:12px;padding:12px}.admin summary{font-size:12px;font-weight:700;cursor:pointer}.admin input{margin-top:10px}.hidden{display:none!important}footer{max-width:1120px;margin:auto;padding:20px;color:#8ba0b4;font-size:10px}@media(max-width:780px){.layout{grid-template-columns:1fr}main{padding:0 12px}.card{padding:17px}}@media(max-width:480px){.tag{display:none}.two{grid-template-columns:1fr;gap:0}}
-</style></head><body><header><div class="brand">✦ BLUE ARCHIVE <b>FanArt AI</b></div><div class="tag">CLOUD GENERATION STUDIO · v0.3</div></header><main><section class="hero"><div class="kicker">SCHALE · CREATIVE LAB</div><h1>あなたのキヴォトスを、<em>高画質で。</em></h1><p>クラウド画像生成と4倍アップスケールに対応する開発版。</p></section><section class="card" style="margin-top:18px"><div class="head"><h2><span class="step">DB</span>生徒データベース</h2><span class="sub" id="dbCount">読み込み中</span></div>
+</style></head><body><header><div class="brand">✦ BLUE ARCHIVE <b>FanArt AI</b></div><div class="tag">CLOUD GENERATION STUDIO · v0.5.1</div></header><main><section class="hero"><div class="kicker">SCHALE · CREATIVE LAB</div><h1>あなたのキヴォトスを、<em>高画質で。</em></h1><p>クラウド画像生成と4倍アップスケールに対応する開発版。</p></section><section class="card" style="margin-top:18px"><div class="head"><h2><span class="step">DB</span>生徒データベース</h2><span class="sub" id="dbCount">読み込み中</span></div>
 <div class="two"><label><span>生徒を検索</span><input id="dbSearch" placeholder="名前・別名で検索"></label><label><span>学校で絞り込み</span><select id="schoolFilter"><option value="">すべての学校</option></select></label></div>
 <div id="studentGrid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:8px;max-height:300px;overflow:auto"></div>
 <p class="note">生徒名・所属・確認済み衣装バリエーションを収録。登録外の生徒名も自由入力できます。データはJSON形式で編集・拡張可能です。</p></section>
@@ -11,20 +11,77 @@
 <label><span>背景</span><select id="bg"><option>キヴォトスの青空と学園都市</option><option>教室の窓辺</option><option>学園の屋上</option><option>夏の海辺</option><option>桜の並木道</option><option>夜のネオン街</option><option>白背景</option><option>自由指定</option></select></label><label id="bgCustom" class="hidden"><span>背景詳細</span><input id="bgText"></label>
 <div class="two"><label><span>画面比率</span><select id="size"><option value="1024x1536">縦長 2:3</option><option value="1024x1024">正方形 1:1</option><option value="1536x1024">横長 3:2</option></select></label><label><span>生成品質</span><select id="quality"><option value="high">高品質</option><option value="medium">標準</option><option value="low">高速</option></select></label></div>
 <label><span>追加指示</span><textarea id="extra" rows="3" placeholder="色味、雰囲気、小物など"></textarea></label>
-<label><span>開発者モード</span><input id="adminToken" type="password" placeholder="管理者トークン（任意・管理者機能用）"></label>
+<section class="admin" style="margin-bottom:16px">
+  <div class="rowtitle"><b>開発者モード</b><span id="adminState" role="status" style="color:#71869b;font-weight:700">未認証</span></div>
+  <label><span>管理者トークン</span><input id="adminToken" type="password" autocomplete="off" maxlength="512" placeholder="RenderのADMIN_TOKENを入力"></label>
+  <div class="actions"><button class="btn primary" id="adminVerify" type="button">認証する</button><button class="btn soft" id="adminLogout" type="button" disabled>ログアウト</button></div>
+  <p class="note" id="adminNote" aria-live="polite">認証成功後、全年齢向け生成・編集のアプリ内回数制限を解除します。API料金・提供元の制限は適用されます。</p>
+</section>
 <div class="actions"><button class="btn primary" id="build">プロンプト作成</button><button class="btn soft" id="reset">リセット</button></div></section>
 <aside class="card"><div class="head"><h2><span class="step">02</span>生成結果</h2><span class="sub" id="apiStatus">接続確認中</span></div><div class="preview" id="preview"><div class="placeholder">YOUR NEXT<br>MASTERPIECE</div></div><div class="status" id="status">設定を入力してプロンプトを作成してください。</div><div class="rowtitle"><b>生成プロンプト</b><button class="copy" id="copy" disabled>コピー</button></div><textarea class="output" id="prompt" readonly placeholder="プロンプトがここに表示されます"></textarea><button class="btn primary wide" id="generate" disabled>☁ 画像を生成</button><div class="result-actions"><button class="btn soft" id="upscale" disabled>✧ 4倍高画質化</button><button class="btn soft" id="download" disabled>画像を保存</button></div>
 <div class="rowtitle"><b>画像編集・再生成</b></div><textarea id="editPrompt" rows="2" placeholder="例：背景を夕暮れの屋上に変更。キャラクターの顔と衣装は維持する"></textarea><div class="result-actions"><button class="btn soft" id="edit" disabled>選択画像を編集</button><button class="btn soft" id="regenerate" disabled>同じ設定で再生成</button></div>
 <div class="rowtitle"><b>マイギャラリー</b><button class="copy" id="clearGallery">履歴を消去</button></div><div id="gallery" style="display:grid;grid-template-columns:repeat(3,1fr);gap:7px"></div><p class="note">生成と高画質化にはサーバーにAPIキーを設定してください。生成・アップスケールのAPI料金やプロバイダー側のレート制限は適用されます。</p><details class="admin"><summary>開発者用：生成履歴を確認</summary><button class="btn soft wide" id="history">履歴を読み込む</button><pre id="historyOutput" style="white-space:pre-wrap;font-size:10px"></pre></details></aside></div></main><footer>非公式ファンメイドツール。Blue Archiveおよび関連キャラクターの権利は各権利者に帰属します。</footer>
 <script>
-let currentImage=null,currentPrompt="";
+let currentImage=null,currentPrompt="",students=[],gallery=[],verifiedToken="",authAttempt=0,upscaleAvailable=false;
+try {
+  const old=JSON.parse(localStorage.getItem("baGallery")||"[]");
+  if(Array.isArray(old)) gallery=old.filter(x=>x&&typeof x.image==="string"&&/^data:image\/(png|jpeg|webp);base64,/.test(x.image));
+} catch(e){console.warn("ギャラリーの読み込みに失敗しました。");}
+
 const $=id=>document.getElementById(id);
+function authState(message,success=false){
+  $("adminState").textContent=success?"開発者モード：有効":message;
+  $("adminState").style.color=success?"#17834b":"#71869b";
+  $("adminLogout").disabled=!verifiedToken&&!$("adminToken").value;
+}
+function clearAuth(){
+  authAttempt++;
+  verifiedToken="";
+  $("adminVerify").disabled=false;
+  authState("未認証");
+  $("adminNote").textContent="認証するとアプリ内の回数制限を解除します（API料金・安全性制限はそのまま）。";
+}
+$("adminToken").addEventListener("input",clearAuth);
+$("adminVerify").onclick=async()=>{
+  const token=$("adminToken").value.trim();
+  if(!token){$("adminNote").textContent="管理者トークンを入力してください。";return;}
+  verifiedToken="";
+  const attempt=++authAttempt;
+  authState("確認中");
+  $("adminVerify").disabled=true;
+  try{
+    const r=await fetch("/api/admin/status",{headers:{"x-admin-token":token},cache:"no-store"});
+    const data=await r.json();
+    if(attempt!==authAttempt)return;
+    if(!r.ok||!data.authenticated)throw Error(data.error||"管理者認証に失敗しました。");
+    verifiedToken=token;
+    $("adminToken").value=token;
+    authState("",true);
+    $("adminNote").textContent="認証成功。全年齢向け生成・編集のアプリ内回数制限なし。API料金・API側の上限は適用されます。";
+  }catch(e){
+    if(attempt!==authAttempt)return;
+    authState("認証失敗");
+    $("adminNote").textContent=e.message;
+  }finally{if(attempt===authAttempt)$("adminVerify").disabled=false;}
+};
+$("adminLogout").onclick=()=>{$("adminToken").value="";clearAuth();};
+function paidHeaders(){
+  if($("adminToken").value.trim()&&!verifiedToken)throw Error("先に開発者モードの「認証する」を押してください。");
+  return {"Content-Type":"application/json",...(verifiedToken?{"x-admin-token":verifiedToken}:{})};
+}
+async function paidResult(response){
+  const d=await response.json().catch(()=>({error:"サーバーの応答を確認できませんでした。"}));
+  if(response.status===401&&verifiedToken){clearAuth();$("adminNote").textContent="認証が失効しました。再認証してください。";}
+  if(!response.ok)throw Error(d.error||"処理に失敗しました。");
+  return d;
+}
+
 $("pose").onchange=()=> $("poseCustom").classList.toggle("hidden",$("pose").value!=="自由指定");
 $("bg").onchange=()=> $("bgCustom").classList.toggle("hidden",$("bg").value!=="自由指定");
 
 async function loadStudents(){
  try{
- const r=await fetch("/api/students"); const d=await r.json(); students=d.students||[];
+ const r=await fetch("/api/students"); if(!r.ok)throw Error("DB取得失敗"); const d=await r.json(); students=d.students||[];
  $("dbCount").textContent=`${students.length}名＋衣装違い`;
  const schools=[...new Set(students.map(s=>s.school))].sort();
  $("schoolFilter").innerHTML='<option value="">すべての学校</option>'+schools.map(x=>`<option>${x}</option>`).join("");
@@ -48,20 +105,19 @@ $("dbSearch").oninput=renderStudents;$("schoolFilter").onchange=renderStudents;
 $("char").oninput=()=>{const s=students.find(x=>x.name===$("char").value.trim());$("variant").innerHTML='<option value="">通常・自由指定</option>'+(s?s.variants.map(v=>`<option value="${v}">${v}</option>`).join(""):"");};
 function drawGallery(){
  $("gallery").innerHTML=gallery.slice(0,12).map((x,i)=>`<button class="btn soft" data-gallery="${i}" style="padding:3px;overflow:hidden"><img src="${x.image}" style="width:100%;height:86px;object-fit:cover;border-radius:7px"><small>${new Date(x.date).toLocaleDateString()}</small></button>`).join("");
- $("gallery").querySelectorAll("[data-gallery]").forEach(b=>b.onclick=()=>{currentImage=gallery[+b.dataset.gallery].image;$("preview").innerHTML=`<img src="${currentImage}">`;$("upscale").disabled=false;$("download").disabled=false;$("edit").disabled=false;$("regenerate").disabled=!currentPrompt;$("status").textContent="ギャラリー画像を選択しました。"});
+ $("gallery").querySelectorAll("[data-gallery]").forEach(b=>b.onclick=()=>{const item=gallery[+b.dataset.gallery];currentImage=item.image;currentPrompt=typeof item.prompt==="string"?item.prompt:"";$("prompt").value=currentPrompt;$("generate").disabled=!currentPrompt;$("copy").disabled=!currentPrompt;$("preview").innerHTML=`<img src="${currentImage}">`;$("upscale").disabled=!upscaleAvailable;$("download").disabled=false;$("edit").disabled=false;$("regenerate").disabled=!currentPrompt;$("status").textContent="ギャラリー画像を選択しました。"});
 }
-function saveGallery(img){if(!Array.isArray(gallery)) gallery=[]; gallery.unshift({image:img,date:new Date().toISOString(),prompt:currentPrompt});gallery=gallery.slice(0,30);try{localStorage.setItem("baGallery",JSON.stringify(gallery));}catch(e){console.warn(e);alert("ギャラリーの容量が不足しています。画像をパソコンに保存してください。");}drawGallery();}
+function saveGallery(img){gallery.unshift({image:img,date:new Date().toISOString(),prompt:currentPrompt});gallery=gallery.slice(0,30);try{localStorage.setItem("baGallery",JSON.stringify(gallery));}catch(e){console.warn("ギャラリー容量不足",e);alert("画像は作成されましたが、ギャラリー容量が不足しています。画像を保存してください。");}drawGallery();}
 $("clearGallery").onclick=()=>{if(confirm("このブラウザのギャラリーを消去しますか？")){gallery=[];localStorage.removeItem("baGallery");drawGallery();}};
-$("edit").onclick=async()=>{if(!currentImage)return;const p=$("editPrompt").value.trim();if(!p){alert("編集内容を入力してください");return;}const b=$("edit");b.disabled=true;$("status").textContent="画像を編集しています…";try{const r=await fetch("/api/edit",{method:"POST",headers:{"Content-Type":"application/json","x-admin-token":$("adminToken").value},body:JSON.stringify({image:currentImage,prompt:p})});const d=await r.json();if(!r.ok)throw Error(d.error);currentImage=d.images[0];$("preview").innerHTML=`<img src="${currentImage}">`;saveGallery(currentImage);$("status").textContent="画像編集が完了しました。";$("upscale").disabled=false;$("download").disabled=false;}catch(e){alert(e.message);$("status").textContent=e.message;}finally{b.disabled=false;}};
+$("edit").onclick=async()=>{if(!currentImage)return;const p=$("editPrompt").value.trim();if(!p){alert("編集内容を入力してください");return;}const b=$("edit");b.disabled=true;$("status").textContent="画像を編集しています…";try{const r=await fetch("/api/edit",{method:"POST",headers:paidHeaders(),body:JSON.stringify({image:currentImage,prompt:p})});const d=await paidResult(r);currentImage=d.images[0];$("preview").innerHTML=`<img src="${currentImage}">`;saveGallery(currentImage);$("status").textContent="画像編集が完了しました。";$("upscale").disabled=!upscaleAvailable;$("download").disabled=false;}catch(e){alert(e.message);$("status").textContent=e.message;}finally{b.disabled=false;}};
 $("regenerate").onclick=()=>$("generate").click();
-async function status(){try{const r=await fetch("/api/status");const s=await r.json();$("apiStatus").textContent=s.imageConfigured?(s.upscaleConfigured?"生成・4x接続済み":"生成接続済み / 4x未設定"):"APIキー未設定";}catch{$("apiStatus").textContent="サーバー未接続";}}
-status();
-$("build").onclick=()=>{let c=$("char").value.trim();if(!c){$("char").focus();return;}let pose=$("pose").value==="自由指定"?$("poseText").value:$("pose").value;let variant=$("variant").value;let bg=$("bg").value==="自由指定"?$("bgText").value:$("bg").value;const meta=students.find(s=>s.name===c);currentPrompt=[`${c}${variant?`（${variant}）`:""}のファンアート`,meta?`所属：${meta.school}`:"",`衣装：${variant||$("outfit").value}`,`表情：${$("face").value}`,`ポーズ・構図：${pose}`,`背景：${bg}`,"Blue Archiveの世界観に着想を得た高品質なアニメイラスト。透明感のある色彩、繊細な線画、自然なライティング、丁寧な陰影。","キャラクターの顔・髪型・衣装の特徴を一貫させ、手指と身体構造を自然に描写する。",$("extra").value].filter(Boolean).join("\\n");$("prompt").value=currentPrompt;$("copy").disabled=false;$("generate").disabled=false;$("status").textContent="プロンプト作成済み。画像生成できます。";};
+async function status(){try{const r=await fetch("/api/status");const s=await r.json();upscaleAvailable=!!s.upscaleConfigured;$("apiStatus").textContent=s.imageConfigured?(s.upscaleConfigured?"生成・4x接続済み":"生成接続済み / 4x未設定"):"APIキー未設定";}catch{$("apiStatus").textContent="サーバー未接続";}}
+loadStudents();drawGallery();status();
+$("build").onclick=()=>{let c=$("char").value.trim();if(!c){$("char").focus();return;}let pose=$("pose").value==="自由指定"?$("poseText").value:$("pose").value;let variant=$("variant").value;let bg=$("bg").value==="自由指定"?$("bgText").value:$("bg").value;const meta=students.find(s=>s.name===c);currentPrompt=[`${c}${variant?`（${variant}）`:""}のファンアート`,meta?`所属：${meta.school}`:"",`衣装：${variant||$("outfit").value}`,`表情：${$("face").value}`,`ポーズ・構図：${pose}`,`背景：${bg}`,"Blue Archiveの世界観に着想を得た高品質なアニメイラスト。透明感のある色彩、繊細な線画、自然なライティング、丁寧な陰影。","キャラクターの顔・髪型・衣装の特徴を一貫させ、手指と身体構造を自然に描写する。",$("extra").value].filter(Boolean).join("\n");$("prompt").value=currentPrompt;$("copy").disabled=false;$("generate").disabled=false;$("status").textContent="プロンプト作成済み。画像生成できます。";};
 $("copy").onclick=async()=>{await navigator.clipboard.writeText(currentPrompt);$("copy").textContent="コピー済み";setTimeout(()=>$("copy").textContent="コピー",1200)};
-$("generate").onclick=async()=>{const btn=$("generate");btn.disabled=true;$("status").textContent="クラウドで画像を生成しています…";try{const r=await fetch("/api/generate",{method:"POST",headers:{"Content-Type":"application/json","x-admin-token":$("adminToken").value},body:JSON.stringify({prompt:currentPrompt,size:$("size").value,quality:$("quality").value,n:1})});const d=await r.json();if(!r.ok)throw Error(d.error||"生成に失敗しました");currentImage=d.images[0];$("preview").innerHTML=`<img src="${currentImage}" alt="生成画像">`;$("status").textContent="画像生成が完了しました。4倍高画質化できます。";saveGallery(currentImage);$("edit").disabled=false;$("regenerate").disabled=false;$("upscale").disabled=false;$("download").disabled=false;}catch(e){$("status").textContent=e.message;alert(e.message)}finally{btn.disabled=false}};
-$("upscale").onclick=async()=>{if(!currentImage)return;const btn=$("upscale");btn.disabled=true;$("status").textContent="4倍高画質化を実行中…";try{const r=await fetch("/api/upscale",{method:"POST",headers:{"Content-Type":"application/json","x-admin-token":$("adminToken").value},body:JSON.stringify({image:currentImage})});const d=await r.json();if(!r.ok)throw Error(d.error||"高画質化に失敗しました");currentImage=d.image;$("preview").innerHTML=`<img src="${currentImage}" alt="4倍高画質化画像">`;$("status").textContent="4倍高画質化が完了しました。";$("download").disabled=false;}catch(e){$("status").textContent=e.message;alert(e.message)}finally{btn.disabled=false}};
+$("generate").onclick=async()=>{const btn=$("generate");btn.disabled=true;$("status").textContent="クラウドで画像を生成しています…";try{const r=await fetch("/api/generate",{method:"POST",headers:paidHeaders(),body:JSON.stringify({prompt:currentPrompt,size:$("size").value,quality:$("quality").value,n:1})});const d=await paidResult(r);currentImage=d.images[0];$("preview").innerHTML=`<img src="${currentImage}" alt="生成画像">`;$("status").textContent="画像生成が完了しました。";saveGallery(currentImage);$("edit").disabled=false;$("regenerate").disabled=false;$("upscale").disabled=!upscaleAvailable;$("download").disabled=false;}catch(e){$("status").textContent=e.message;alert(e.message)}finally{btn.disabled=false}};
+$("upscale").onclick=async()=>{if(!currentImage)return;const btn=$("upscale");btn.disabled=true;$("status").textContent="4倍高画質化を実行中…";try{const r=await fetch("/api/upscale",{method:"POST",headers:paidHeaders(),body:JSON.stringify({image:currentImage})});const d=await paidResult(r);currentImage=d.image;$("preview").innerHTML=`<img src="${currentImage}" alt="4倍高画質化画像">`;$("status").textContent="4倍高画質化が完了しました。";$("download").disabled=false;}catch(e){$("status").textContent=e.message;alert(e.message)}finally{btn.disabled=false}};
 $("download").onclick=()=>{if(!currentImage)return;const a=document.createElement("a");a.href=currentImage;a.download="blue-archive-fanart.png";a.click()};
-$("history").onclick=async()=>{try{const r=await fetch("/api/history",{headers:{"x-admin-token":$("adminToken").value}});const d=await r.json();if(!r.ok)throw Error(d.error);$("historyOutput").textContent=JSON.stringify(d.map(x=>({createdAt:x.createdAt,prompt:x.prompt})),null,2)}catch(e){$("historyOutput").textContent=e.message}};
+$("history").onclick=async()=>{try{const r=await fetch("/api/history",{headers:paidHeaders()});const d=await r.json();if(!r.ok)throw Error(d.error);$("historyOutput").textContent=JSON.stringify(d.map(x=>({createdAt:x.createdAt,prompt:x.prompt})),null,2)}catch(e){$("historyOutput").textContent=e.message}};
 $("reset").onclick=()=>{["char","poseText","bgText","extra","prompt"].forEach(id=>$(id).value="");["outfit","face","pose","bg","size","quality"].forEach(id=>$(id).selectedIndex=0);$("poseCustom").classList.add("hidden");$("bgCustom").classList.add("hidden");$("copy").disabled=true;$("generate").disabled=true;$("upscale").disabled=true;$("download").disabled=true;currentImage=null;currentPrompt="";$("preview").innerHTML='<div class="placeholder">YOUR NEXT<br>MASTERPIECE</div>';$("status").textContent="設定を入力してプロンプトを作成してください。"};
-loadStudents();
 </script></body></html>
