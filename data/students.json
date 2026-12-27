@@ -1,0 +1,1399 @@
+{
+  "updated": "2026-12-28",
+  "count": 140,
+  "coverage": "Curated selectable character records and known outfit variants; not an authoritative exhaustive 284-record export. Unknown school affiliations are kept separate instead of guessed.",
+  "students": [
+    {
+      "id": "ba-001",
+      "name": "砂狼シロコ",
+      "school": "アビドス高等学校",
+      "variants": [
+        "水着",
+        "ライディング"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "砂狼シロコ",
+      "aliases": []
+    },
+    {
+      "id": "ba-002",
+      "name": "砂狼シロコ＊テラー",
+      "school": "アビドス高等学校",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "砂狼シロコ＊テラー",
+      "aliases": []
+    },
+    {
+      "id": "ba-003",
+      "name": "小鳥遊ホシノ",
+      "school": "アビドス高等学校",
+      "variants": [
+        "水着",
+        "臨戦"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "小鳥遊ホシノ",
+      "aliases": []
+    },
+    {
+      "id": "ba-004",
+      "name": "十六夜ノノミ",
+      "school": "アビドス高等学校",
+      "variants": [
+        "水着"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "十六夜ノノミ",
+      "aliases": []
+    },
+    {
+      "id": "ba-005",
+      "name": "黒見セリカ",
+      "school": "アビドス高等学校",
+      "variants": [
+        "正月",
+        "水着"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "黒見セリカ",
+      "aliases": []
+    },
+    {
+      "id": "ba-006",
+      "name": "奥空アヤネ",
+      "school": "アビドス高等学校",
+      "variants": [
+        "水着"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "奥空アヤネ",
+      "aliases": []
+    },
+    {
+      "id": "ba-007",
+      "name": "陸八魔アル",
+      "school": "ゲヘナ学園",
+      "variants": [
+        "正月",
+        "ドレス"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "陸八魔アル",
+      "aliases": []
+    },
+    {
+      "id": "ba-008",
+      "name": "鬼方カヨコ",
+      "school": "ゲヘナ学園",
+      "variants": [
+        "正月",
+        "ドレス"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "鬼方カヨコ",
+      "aliases": []
+    },
+    {
+      "id": "ba-009",
+      "name": "浅黄ムツキ",
+      "school": "ゲヘナ学園",
+      "variants": [
+        "正月"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "浅黄ムツキ",
+      "aliases": []
+    },
+    {
+      "id": "ba-010",
+      "name": "伊草ハルカ",
+      "school": "ゲヘナ学園",
+      "variants": [
+        "正月",
+        "ドレス"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "伊草ハルカ",
+      "aliases": []
+    },
+    {
+      "id": "ba-011",
+      "name": "空崎ヒナ",
+      "school": "ゲヘナ学園",
+      "variants": [
+        "水着",
+        "ドレス"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "空崎ヒナ",
+      "aliases": []
+    },
+    {
+      "id": "ba-012",
+      "name": "天雨アコ",
+      "school": "ゲヘナ学園",
+      "variants": [
+        "ドレス"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "天雨アコ",
+      "aliases": []
+    },
+    {
+      "id": "ba-013",
+      "name": "銀鏡イオリ",
+      "school": "ゲヘナ学園",
+      "variants": [
+        "水着"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "銀鏡イオリ",
+      "aliases": []
+    },
+    {
+      "id": "ba-014",
+      "name": "火宮チナツ",
+      "school": "ゲヘナ学園",
+      "variants": [
+        "温泉"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "火宮チナツ",
+      "aliases": []
+    },
+    {
+      "id": "ba-015",
+      "name": "棗イロハ",
+      "school": "ゲヘナ学園",
+      "variants": [
+        "水着"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "棗イロハ",
+      "aliases": []
+    },
+    {
+      "id": "ba-016",
+      "name": "丹花イブキ",
+      "school": "ゲヘナ学園",
+      "variants": [
+        "水着"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "丹花イブキ",
+      "aliases": []
+    },
+    {
+      "id": "ba-017",
+      "name": "羽沼マコト",
+      "school": "ゲヘナ学園",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "羽沼マコト",
+      "aliases": []
+    },
+    {
+      "id": "ba-018",
+      "name": "京極サツキ",
+      "school": "ゲヘナ学園",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "京極サツキ",
+      "aliases": []
+    },
+    {
+      "id": "ba-019",
+      "name": "下倉メグ",
+      "school": "ゲヘナ学園",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "下倉メグ",
+      "aliases": []
+    },
+    {
+      "id": "ba-020",
+      "name": "愛清フウカ",
+      "school": "ゲヘナ学園",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "愛清フウカ",
+      "aliases": []
+    },
+    {
+      "id": "ba-021",
+      "name": "牛牧ジュリ",
+      "school": "ゲヘナ学園",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "牛牧ジュリ",
+      "aliases": []
+    },
+    {
+      "id": "ba-022",
+      "name": "赤司ジュンコ",
+      "school": "ゲヘナ学園",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "赤司ジュンコ",
+      "aliases": []
+    },
+    {
+      "id": "ba-023",
+      "name": "獅子堂イズミ",
+      "school": "ゲヘナ学園",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "獅子堂イズミ",
+      "aliases": []
+    },
+    {
+      "id": "ba-024",
+      "name": "鰐渕アカリ",
+      "school": "ゲヘナ学園",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "鰐渕アカリ",
+      "aliases": []
+    },
+    {
+      "id": "ba-025",
+      "name": "黒舘ハルナ",
+      "school": "ゲヘナ学園",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "黒舘ハルナ",
+      "aliases": []
+    },
+    {
+      "id": "ba-026",
+      "name": "氷室セナ",
+      "school": "ゲヘナ学園",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "氷室セナ",
+      "aliases": []
+    },
+    {
+      "id": "ba-027",
+      "name": "和楽チセ",
+      "school": "ゲヘナ学園",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "和楽チセ",
+      "aliases": []
+    },
+    {
+      "id": "ba-028",
+      "name": "桐藤ナギサ",
+      "school": "トリニティ総合学園",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "桐藤ナギサ",
+      "aliases": []
+    },
+    {
+      "id": "ba-029",
+      "name": "百合園セイア",
+      "school": "トリニティ総合学園",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "百合園セイア",
+      "aliases": []
+    },
+    {
+      "id": "ba-030",
+      "name": "聖園ミカ",
+      "school": "トリニティ総合学園",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "聖園ミカ",
+      "aliases": []
+    },
+    {
+      "id": "ba-031",
+      "name": "阿慈谷ヒフミ",
+      "school": "トリニティ総合学園",
+      "variants": [
+        "水着",
+        "レーシング"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "阿慈谷ヒフミ",
+      "aliases": []
+    },
+    {
+      "id": "ba-032",
+      "name": "白洲アズサ",
+      "school": "トリニティ総合学園",
+      "variants": [
+        "水着",
+        "レーシング"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "白洲アズサ",
+      "aliases": []
+    },
+    {
+      "id": "ba-033",
+      "name": "浦和ハナコ",
+      "school": "トリニティ総合学園",
+      "variants": [
+        "水着"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "浦和ハナコ",
+      "aliases": []
+    },
+    {
+      "id": "ba-034",
+      "name": "下江コハル",
+      "school": "トリニティ総合学園",
+      "variants": [
+        "水着"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "下江コハル",
+      "aliases": []
+    },
+    {
+      "id": "ba-035",
+      "name": "古関ウイ",
+      "school": "トリニティ総合学園",
+      "variants": [
+        "水着"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "古関ウイ",
+      "aliases": []
+    },
+    {
+      "id": "ba-036",
+      "name": "若葉ヒナタ",
+      "school": "トリニティ総合学園",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "若葉ヒナタ",
+      "aliases": []
+    },
+    {
+      "id": "ba-037",
+      "name": "伊落マリー",
+      "school": "トリニティ総合学園",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "伊落マリー",
+      "aliases": []
+    },
+    {
+      "id": "ba-038",
+      "name": "歌住サクラコ",
+      "school": "トリニティ総合学園",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "歌住サクラコ",
+      "aliases": []
+    },
+    {
+      "id": "ba-039",
+      "name": "剣先ツルギ",
+      "school": "トリニティ総合学園",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "剣先ツルギ",
+      "aliases": []
+    },
+    {
+      "id": "ba-040",
+      "name": "静山マシロ",
+      "school": "トリニティ総合学園",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "静山マシロ",
+      "aliases": []
+    },
+    {
+      "id": "ba-041",
+      "name": "守月スズミ",
+      "school": "トリニティ総合学園",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "守月スズミ",
+      "aliases": []
+    },
+    {
+      "id": "ba-042",
+      "name": "栗村アイリ",
+      "school": "トリニティ総合学園",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "栗村アイリ",
+      "aliases": []
+    },
+    {
+      "id": "ba-043",
+      "name": "柚鳥ナツ",
+      "school": "トリニティ総合学園",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "柚鳥ナツ",
+      "aliases": []
+    },
+    {
+      "id": "ba-044",
+      "name": "杏山カズサ",
+      "school": "トリニティ総合学園",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "杏山カズサ",
+      "aliases": []
+    },
+    {
+      "id": "ba-045",
+      "name": "蒼森ミネ",
+      "school": "トリニティ総合学園",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "蒼森ミネ",
+      "aliases": []
+    },
+    {
+      "id": "ba-046",
+      "name": "早瀬ユウカ",
+      "school": "ミレニアムサイエンススクール",
+      "variants": [
+        "体操服",
+        "パジャマ"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "早瀬ユウカ",
+      "aliases": []
+    },
+    {
+      "id": "ba-047",
+      "name": "生塩ノア",
+      "school": "ミレニアムサイエンススクール",
+      "variants": [
+        "パジャマ"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "生塩ノア",
+      "aliases": []
+    },
+    {
+      "id": "ba-048",
+      "name": "黒崎コユキ",
+      "school": "ミレニアムサイエンススクール",
+      "variants": [
+        "パジャマ"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "黒崎コユキ",
+      "aliases": []
+    },
+    {
+      "id": "ba-049",
+      "name": "調月リオ",
+      "school": "ミレニアムサイエンススクール",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "調月リオ",
+      "aliases": []
+    },
+    {
+      "id": "ba-050",
+      "name": "天童アリス",
+      "school": "ミレニアムサイエンススクール",
+      "variants": [
+        "メイド",
+        "臨戦"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "天童アリス",
+      "aliases": []
+    },
+    {
+      "id": "ba-051",
+      "name": "才羽モモイ",
+      "school": "ミレニアムサイエンススクール",
+      "variants": [
+        "メイド"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "才羽モモイ",
+      "aliases": []
+    },
+    {
+      "id": "ba-052",
+      "name": "才羽ミドリ",
+      "school": "ミレニアムサイエンススクール",
+      "variants": [
+        "メイド"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "才羽ミドリ",
+      "aliases": []
+    },
+    {
+      "id": "ba-053",
+      "name": "花岡ユズ",
+      "school": "ミレニアムサイエンススクール",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "花岡ユズ",
+      "aliases": []
+    },
+    {
+      "id": "ba-054",
+      "name": "小塗マキ",
+      "school": "ミレニアムサイエンススクール",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "小塗マキ",
+      "aliases": []
+    },
+    {
+      "id": "ba-055",
+      "name": "美甘ネル",
+      "school": "ミレニアムサイエンススクール",
+      "variants": [
+        "バニーガール",
+        "制服"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "美甘ネル",
+      "aliases": []
+    },
+    {
+      "id": "ba-056",
+      "name": "角楯カリン",
+      "school": "ミレニアムサイエンススクール",
+      "variants": [
+        "バニーガール",
+        "制服"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "角楯カリン",
+      "aliases": []
+    },
+    {
+      "id": "ba-057",
+      "name": "一之瀬アスナ",
+      "school": "ミレニアムサイエンススクール",
+      "variants": [
+        "バニーガール",
+        "制服"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "一之瀬アスナ",
+      "aliases": []
+    },
+    {
+      "id": "ba-058",
+      "name": "飛鳥馬トキ",
+      "school": "ミレニアムサイエンススクール",
+      "variants": [
+        "バニーガール",
+        "臨戦"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "飛鳥馬トキ",
+      "aliases": []
+    },
+    {
+      "id": "ba-059",
+      "name": "各務チヒロ",
+      "school": "ミレニアムサイエンススクール",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "各務チヒロ",
+      "aliases": []
+    },
+    {
+      "id": "ba-060",
+      "name": "明星ヒマリ",
+      "school": "ミレニアムサイエンススクール",
+      "variants": [
+        "臨戦"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "明星ヒマリ",
+      "aliases": []
+    },
+    {
+      "id": "ba-061",
+      "name": "音瀬コタマ",
+      "school": "ミレニアムサイエンススクール",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "音瀬コタマ",
+      "aliases": []
+    },
+    {
+      "id": "ba-062",
+      "name": "豊見コトリ",
+      "school": "ミレニアムサイエンススクール",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "豊見コトリ",
+      "aliases": []
+    },
+    {
+      "id": "ba-063",
+      "name": "白石ウタハ",
+      "school": "ミレニアムサイエンススクール",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "白石ウタハ",
+      "aliases": []
+    },
+    {
+      "id": "ba-064",
+      "name": "猫塚ヒビキ",
+      "school": "ミレニアムサイエンススクール",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "猫塚ヒビキ",
+      "aliases": []
+    },
+    {
+      "id": "ba-065",
+      "name": "室笠アカネ",
+      "school": "ミレニアムサイエンススクール",
+      "variants": [
+        "バニーガール",
+        "制服"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "室笠アカネ",
+      "aliases": []
+    },
+    {
+      "id": "ba-066",
+      "name": "伊草ハレ",
+      "school": "ミレニアムサイエンススクール",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "伊草ハレ",
+      "aliases": []
+    },
+    {
+      "id": "ba-067",
+      "name": "和泉元エイミ",
+      "school": "ミレニアムサイエンススクール",
+      "variants": [
+        "水着",
+        "臨戦"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "和泉元エイミ",
+      "aliases": []
+    },
+    {
+      "id": "ba-068",
+      "name": "久田イズナ",
+      "school": "百鬼夜行連合学院",
+      "variants": [
+        "水着"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "久田イズナ",
+      "aliases": []
+    },
+    {
+      "id": "ba-069",
+      "name": "千鳥ミチル",
+      "school": "百鬼夜行連合学院",
+      "variants": [
+        "水着"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "千鳥ミチル",
+      "aliases": []
+    },
+    {
+      "id": "ba-070",
+      "name": "大野ツクヨ",
+      "school": "百鬼夜行連合学院",
+      "variants": [
+        "ドレス"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "大野ツクヨ",
+      "aliases": []
+    },
+    {
+      "id": "ba-071",
+      "name": "桑上カホ",
+      "school": "百鬼夜行連合学院",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "桑上カホ",
+      "aliases": []
+    },
+    {
+      "id": "ba-072",
+      "name": "河和シズコ",
+      "school": "百鬼夜行連合学院",
+      "variants": [
+        "水着"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "河和シズコ",
+      "aliases": []
+    },
+    {
+      "id": "ba-073",
+      "name": "春日ツバキ",
+      "school": "百鬼夜行連合学院",
+      "variants": [
+        "ガイド"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "春日ツバキ",
+      "aliases": []
+    },
+    {
+      "id": "ba-074",
+      "name": "水羽ミモリ",
+      "school": "百鬼夜行連合学院",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "水羽ミモリ",
+      "aliases": []
+    },
+    {
+      "id": "ba-075",
+      "name": "桐生キキョウ",
+      "school": "百鬼夜行連合学院",
+      "variants": [
+        "水着"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "桐生キキョウ",
+      "aliases": []
+    },
+    {
+      "id": "ba-076",
+      "name": "御稜ナグサ",
+      "school": "百鬼夜行連合学院",
+      "variants": [
+        "水着"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "御稜ナグサ",
+      "aliases": []
+    },
+    {
+      "id": "ba-077",
+      "name": "不破レンゲ",
+      "school": "百鬼夜行連合学院",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "不破レンゲ",
+      "aliases": []
+    },
+    {
+      "id": "ba-078",
+      "name": "朝比奈フィーナ",
+      "school": "百鬼夜行連合学院",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "朝比奈フィーナ",
+      "aliases": []
+    },
+    {
+      "id": "ba-079",
+      "name": "狐坂ワカモ",
+      "school": "百鬼夜行連合学院",
+      "variants": [
+        "水着"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "狐坂ワカモ",
+      "aliases": []
+    },
+    {
+      "id": "ba-080",
+      "name": "風巻トウカ",
+      "school": "百鬼夜行連合学院",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "風巻トウカ",
+      "aliases": []
+    },
+    {
+      "id": "ba-081",
+      "name": "連河チェリノ",
+      "school": "レッドウィンター連邦学園",
+      "variants": [
+        "温泉"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "連河チェリノ",
+      "aliases": []
+    },
+    {
+      "id": "ba-082",
+      "name": "池倉マリナ",
+      "school": "レッドウィンター連邦学園",
+      "variants": [
+        "水着"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "池倉マリナ",
+      "aliases": []
+    },
+    {
+      "id": "ba-083",
+      "name": "間宵シグレ",
+      "school": "レッドウィンター連邦学園",
+      "variants": [
+        "温泉"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "間宵シグレ",
+      "aliases": []
+    },
+    {
+      "id": "ba-084",
+      "name": "佐城トモエ",
+      "school": "レッドウィンター連邦学園",
+      "variants": [
+        "チャイナ"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "佐城トモエ",
+      "aliases": []
+    },
+    {
+      "id": "ba-085",
+      "name": "安守ミノリ",
+      "school": "レッドウィンター連邦学園",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "安守ミノリ",
+      "aliases": []
+    },
+    {
+      "id": "ba-086",
+      "name": "メル",
+      "school": "レッドウィンター連邦学園",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "メル",
+      "aliases": []
+    },
+    {
+      "id": "ba-087",
+      "name": "モミジ",
+      "school": "レッドウィンター連邦学園",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "モミジ",
+      "aliases": []
+    },
+    {
+      "id": "ba-088",
+      "name": "ヤクモ",
+      "school": "レッドウィンター連邦学園",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "ヤクモ",
+      "aliases": []
+    },
+    {
+      "id": "ba-089",
+      "name": "ニコ",
+      "school": "レッドウィンター連邦学園",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "ニコ",
+      "aliases": []
+    },
+    {
+      "id": "ba-090",
+      "name": "クルミ",
+      "school": "レッドウィンター連邦学園",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "クルミ",
+      "aliases": []
+    },
+    {
+      "id": "ba-091",
+      "name": "レイ",
+      "school": "レッドウィンター連邦学園",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "レイ",
+      "aliases": []
+    },
+    {
+      "id": "ba-092",
+      "name": "竜華キサキ",
+      "school": "山海経高級中学校",
+      "variants": [
+        "水着"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "竜華キサキ",
+      "aliases": []
+    },
+    {
+      "id": "ba-093",
+      "name": "近衛ミナ",
+      "school": "山海経高級中学校",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "近衛ミナ",
+      "aliases": []
+    },
+    {
+      "id": "ba-094",
+      "name": "朱城ルミ",
+      "school": "山海経高級中学校",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "朱城ルミ",
+      "aliases": []
+    },
+    {
+      "id": "ba-095",
+      "name": "鹿山レイジョ",
+      "school": "山海経高級中学校",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "鹿山レイジョ",
+      "aliases": []
+    },
+    {
+      "id": "ba-096",
+      "name": "薬子サヤ",
+      "school": "山海経高級中学校",
+      "variants": [
+        "私服"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "薬子サヤ",
+      "aliases": []
+    },
+    {
+      "id": "ba-097",
+      "name": "ルミ",
+      "school": "山海経高級中学校",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "ルミ",
+      "aliases": []
+    },
+    {
+      "id": "ba-098",
+      "name": "月雪ミヤコ",
+      "school": "SRT特殊学園",
+      "variants": [
+        "水着"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "月雪ミヤコ",
+      "aliases": []
+    },
+    {
+      "id": "ba-099",
+      "name": "空井サキ",
+      "school": "SRT特殊学園",
+      "variants": [
+        "水着"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "空井サキ",
+      "aliases": []
+    },
+    {
+      "id": "ba-100",
+      "name": "霞沢ミユ",
+      "school": "SRT特殊学園",
+      "variants": [
+        "水着"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "霞沢ミユ",
+      "aliases": []
+    },
+    {
+      "id": "ba-101",
+      "name": "風倉モエ",
+      "school": "SRT特殊学園",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "風倉モエ",
+      "aliases": []
+    },
+    {
+      "id": "ba-102",
+      "name": "七度ユキノ",
+      "school": "SRT特殊学園",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "七度ユキノ",
+      "aliases": []
+    },
+    {
+      "id": "ba-103",
+      "name": "中務キリノ",
+      "school": "ヴァルキューレ警察学校",
+      "variants": [
+        "水着"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "中務キリノ",
+      "aliases": []
+    },
+    {
+      "id": "ba-104",
+      "name": "合歓垣フブキ",
+      "school": "ヴァルキューレ警察学校",
+      "variants": [
+        "水着"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "合歓垣フブキ",
+      "aliases": []
+    },
+    {
+      "id": "ba-105",
+      "name": "尾刃カンナ",
+      "school": "ヴァルキューレ警察学校",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "尾刃カンナ",
+      "aliases": []
+    },
+    {
+      "id": "ba-106",
+      "name": "高嶺",
+      "school": "ヴァルキューレ警察学校",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "高嶺",
+      "aliases": []
+    },
+    {
+      "id": "ba-107",
+      "name": "秤アツコ",
+      "school": "アリウス分校",
+      "variants": [
+        "水着"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "秤アツコ",
+      "aliases": []
+    },
+    {
+      "id": "ba-108",
+      "name": "戒野ミサキ",
+      "school": "アリウス分校",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "戒野ミサキ",
+      "aliases": []
+    },
+    {
+      "id": "ba-109",
+      "name": "槌永ヒヨリ",
+      "school": "アリウス分校",
+      "variants": [
+        "水着"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "槌永ヒヨリ",
+      "aliases": []
+    },
+    {
+      "id": "ba-110",
+      "name": "剣先サオリ",
+      "school": "アリウス分校",
+      "variants": [
+        "水着",
+        "ドレス"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "剣先サオリ",
+      "aliases": []
+    },
+    {
+      "id": "ba-111",
+      "name": "内海アオバ",
+      "school": "ハイランダー鉄道学園",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "内海アオバ",
+      "aliases": []
+    },
+    {
+      "id": "ba-112",
+      "name": "橘ヒカリ",
+      "school": "ハイランダー鉄道学園",
+      "variants": [
+        "制服"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "橘ヒカリ",
+      "aliases": []
+    },
+    {
+      "id": "ba-113",
+      "name": "橘ノゾミ",
+      "school": "ハイランダー鉄道学園",
+      "variants": [
+        "制服"
+      ],
+      "source": "community-wiki-verified-name",
+      "display": "橘ノゾミ",
+      "aliases": []
+    },
+    {
+      "id": "ba-114",
+      "name": "初音ミク",
+      "school": "その他・所属未確認",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "初音ミク",
+      "aliases": []
+    },
+    {
+      "id": "ba-115",
+      "name": "佐天涙子",
+      "school": "その他・所属未確認",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "佐天涙子",
+      "aliases": []
+    },
+    {
+      "id": "ba-116",
+      "name": "食蜂操祈",
+      "school": "その他・所属未確認",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "食蜂操祈",
+      "aliases": []
+    },
+    {
+      "id": "ba-117",
+      "name": "マミ",
+      "school": "その他・所属未確認",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "マミ",
+      "aliases": []
+    },
+    {
+      "id": "ba-118",
+      "name": "イクミ",
+      "school": "その他・所属未確認",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "イクミ",
+      "aliases": []
+    },
+    {
+      "id": "ba-119",
+      "name": "シミコ",
+      "school": "その他・所属未確認",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "シミコ",
+      "aliases": []
+    },
+    {
+      "id": "ba-120",
+      "name": "シノン",
+      "school": "その他・所属未確認",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "シノン",
+      "aliases": []
+    },
+    {
+      "id": "ba-121",
+      "name": "エリ",
+      "school": "その他・所属未確認",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "エリ",
+      "aliases": []
+    },
+    {
+      "id": "ba-122",
+      "name": "エリカ",
+      "school": "その他・所属未確認",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "エリカ",
+      "aliases": []
+    },
+    {
+      "id": "ba-123",
+      "name": "エリナ",
+      "school": "その他・所属未確認",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "エリナ",
+      "aliases": []
+    },
+    {
+      "id": "ba-124",
+      "name": "オトギ",
+      "school": "その他・所属未確認",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "オトギ",
+      "aliases": []
+    },
+    {
+      "id": "ba-125",
+      "name": "アオバ",
+      "school": "その他・所属未確認",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "アオバ",
+      "aliases": []
+    },
+    {
+      "id": "ba-126",
+      "name": "カエデ",
+      "school": "その他・所属未確認",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "カエデ",
+      "aliases": []
+    },
+    {
+      "id": "ba-127",
+      "name": "カノエ",
+      "school": "その他・所属未確認",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "カノエ",
+      "aliases": []
+    },
+    {
+      "id": "ba-128",
+      "name": "カノン",
+      "school": "その他・所属未確認",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "カノン",
+      "aliases": []
+    },
+    {
+      "id": "ba-129",
+      "name": "ココナ",
+      "school": "その他・所属未確認",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "ココナ",
+      "aliases": []
+    },
+    {
+      "id": "ba-130",
+      "name": "ココロ",
+      "school": "その他・所属未確認",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "ココロ",
+      "aliases": []
+    },
+    {
+      "id": "ba-131",
+      "name": "コトネ",
+      "school": "その他・所属未確認",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "コトネ",
+      "aliases": []
+    },
+    {
+      "id": "ba-132",
+      "name": "コノカ",
+      "school": "その他・所属未確認",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "コノカ",
+      "aliases": []
+    },
+    {
+      "id": "ba-133",
+      "name": "スバル",
+      "school": "その他・所属未確認",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "スバル",
+      "aliases": []
+    },
+    {
+      "id": "ba-134",
+      "name": "タカネ",
+      "school": "その他・所属未確認",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "タカネ",
+      "aliases": []
+    },
+    {
+      "id": "ba-135",
+      "name": "ツムギ",
+      "school": "その他・所属未確認",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "ツムギ",
+      "aliases": []
+    },
+    {
+      "id": "ba-136",
+      "name": "ニヤ",
+      "school": "その他・所属未確認",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "ニヤ",
+      "aliases": []
+    },
+    {
+      "id": "ba-137",
+      "name": "ラブ",
+      "school": "その他・所属未確認",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "ラブ",
+      "aliases": []
+    },
+    {
+      "id": "ba-138",
+      "name": "フユ",
+      "school": "その他・所属未確認",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "フユ",
+      "aliases": []
+    },
+    {
+      "id": "ba-139",
+      "name": "ウララ",
+      "school": "その他・所属未確認",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "ウララ",
+      "aliases": []
+    },
+    {
+      "id": "ba-140",
+      "name": "アンナ",
+      "school": "その他・所属未確認",
+      "variants": [],
+      "source": "community-wiki-verified-name",
+      "display": "アンナ",
+      "aliases": []
+    }
+  ]
+}
