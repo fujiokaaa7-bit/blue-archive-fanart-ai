@@ -1,123 +1,155 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Blue Archive FanArt AI v0.5.1</title><style>
-:root{--ink:#203650;--muted:#71869b;--blue:#398fe0;--line:#dfeaf4;--bg:#f3f8fd}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,"Noto Sans JP",sans-serif}header{height:64px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 max(calc((100vw - 1120px)/2),22px)}.brand{font-weight:850;letter-spacing:.08em;color:#2e5679}.brand b{color:var(--blue)}.tag{font-size:10px;letter-spacing:.16em;color:#8aa0b5;font-weight:800}main{max-width:1120px;margin:28px auto;padding:0 20px}.hero{padding:30px 38px;border:1px solid #d8eafa;border-radius:22px;background:linear-gradient(115deg,#e5f3ff,#f8fbff 65%,#e8f5ff)}.kicker{font-size:10px;letter-spacing:.2em;color:#448fd3;font-weight:850}.hero h1{font-size:clamp(28px,4vw,42px);line-height:1.3;margin:10px 0}.hero em{font-style:normal;color:#418ed9}.hero p{font-size:13px;color:var(--muted)}.layout{display:grid;grid-template-columns:1.05fr .95fr;gap:18px;margin-top:20px}.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 8px 25px #244b6908}.head{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}.head h2{font-size:17px;margin:0}.step{font-size:10px;color:#438ed3;background:#eaf5ff;padding:6px 9px;border-radius:8px;margin-right:9px}.sub{font-size:10px;color:#8ca0b2;letter-spacing:.14em;font-weight:800}label{display:block;margin:0 0 14px}label>span{display:block;font-size:12px;font-weight:750;margin-bottom:7px}input,select,textarea{width:100%;border:1px solid #dce7f0;border-radius:9px;background:#fbfdff;padding:11px 12px;color:#304b65;font:13px system-ui}textarea{resize:vertical;line-height:1.6}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.btn{border:0;border-radius:10px;padding:12px 16px;font-weight:750;cursor:pointer;font-size:12px}.primary{background:linear-gradient(100deg,#398bdc,#67b4ed);color:white}.soft{background:#eef4f9;color:#637e98}.primary:disabled{opacity:.45;cursor:not-allowed}.actions{display:flex;gap:9px}.preview{min-height:240px;border-radius:14px;background:radial-gradient(circle at 50% 40%,#fff,#eff8ff 48%,#dceeff);border:1px solid #e0eefb;display:grid;place-items:center;overflow:hidden}.preview img{width:100%;height:100%;object-fit:contain;max-height:540px}.placeholder{text-align:center;color:#70a5d4;font-weight:850;letter-spacing:.12em}.status{font-size:10px;color:#8399ad;margin:12px 0}.rowtitle{display:flex;justify-content:space-between;align-items:center;font-size:12px;margin:12px 0 8px}.copy{border:0;border-radius:7px;padding:7px 10px;background:#edf6ff;color:#3989d2;font-size:10px;font-weight:800;cursor:pointer}.output{min-height:130px;background:#f8fbfe;font-size:11px}.wide{width:100%;margin-top:10px}.note{font-size:10px;color:#8b9eaf;line-height:1.65}.result-actions{display:flex;gap:8px}.result-actions button{flex:1}.admin{margin-top:18px;background:#f8fbff;border:1px solid var(--line);border-radius:12px;padding:12px}.admin summary{font-size:12px;font-weight:700;cursor:pointer}.admin input{margin-top:10px}.hidden{display:none!important}footer{max-width:1120px;margin:auto;padding:20px;color:#8ba0b4;font-size:10px}@media(max-width:780px){.layout{grid-template-columns:1fr}main{padding:0 12px}.card{padding:17px}}@media(max-width:480px){.tag{display:none}.two{grid-template-columns:1fr;gap:0}}
-</style></head><body><header><div class="brand">✦ BLUE ARCHIVE <b>FanArt AI</b></div><div class="tag">CLOUD GENERATION STUDIO · v0.5.1</div></header><main><section class="hero"><div class="kicker">SCHALE · CREATIVE LAB</div><h1>あなたのキヴォトスを、<em>高画質で。</em></h1><p>クラウド画像生成と4倍アップスケールに対応する開発版。</p></section><section class="card" style="margin-top:18px"><div class="head"><h2><span class="step">DB</span>生徒データベース</h2><span class="sub" id="dbCount">読み込み中</span></div>
-<div class="two"><label><span>生徒を検索</span><input id="dbSearch" placeholder="名前・別名で検索"></label><label><span>学校で絞り込み</span><select id="schoolFilter"><option value="">すべての学校</option></select></label></div>
-<div id="studentGrid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:8px;max-height:300px;overflow:auto"></div>
-<p class="note">生徒名・所属・確認済み衣装バリエーションを収録。登録外の生徒名も自由入力できます。データはJSON形式で編集・拡張可能です。</p></section>
-<div class="layout"><section class="card"><div class="head"><h2><span class="step">01</span>生成設定</h2><span class="sub">PROMPT BUILDER</span></div>
-<label><span>キャラクター名</span><input id="char" list="chars" placeholder="例：早瀬ユウカ / 成人OC名"><datalist id="chars"><option>砂狼シロコ</option><option>小鳥遊ホシノ</option><option>早瀬ユウカ</option><option>天童アリス</option><option>聖園ミカ</option><option>空崎ヒナ</option><option>陸八魔アル</option></datalist></label>
-<label><span>登録済み衣装バリエーション</span><select id="variant"><option value="">通常・自由指定</option></select></label><div class="two"><label><span>衣装</span><select id="outfit"><option>通常衣装</option><option>制服</option><option>水着</option><option>体操服</option><option>メイド服</option><option>私服</option><option>ドレス</option><option>オリジナル衣装</option></select></label><label><span>表情</span><select id="face"><option>優しい笑顔</option><option>満面の笑顔</option><option>照れ顔</option><option>真剣な表情</option><option>ウインク</option><option>クールな表情</option></select></label></div>
-<label><span>ポーズ・構図</span><select id="pose"><option>自然な立ち姿、全身</option><option>手を振る、上半身</option><option>ピースサイン、バストアップ</option><option>座ってくつろぐ</option><option>躍動感のあるアクション</option><option>自由指定</option></select></label><label id="poseCustom" class="hidden"><span>ポーズ詳細</span><input id="poseText"></label>
-<label><span>背景</span><select id="bg"><option>キヴォトスの青空と学園都市</option><option>教室の窓辺</option><option>学園の屋上</option><option>夏の海辺</option><option>桜の並木道</option><option>夜のネオン街</option><option>白背景</option><option>自由指定</option></select></label><label id="bgCustom" class="hidden"><span>背景詳細</span><input id="bgText"></label>
-<div class="two"><label><span>画面比率</span><select id="size"><option value="1024x1536">縦長 2:3</option><option value="1024x1024">正方形 1:1</option><option value="1536x1024">横長 3:2</option></select></label><label><span>生成品質</span><select id="quality"><option value="high">高品質</option><option value="medium">標準</option><option value="low">高速</option></select></label></div>
-<label><span>追加指示</span><textarea id="extra" rows="3" placeholder="色味、雰囲気、小物など"></textarea></label>
-<section class="admin" style="margin-bottom:16px">
-  <div class="rowtitle"><b>開発者モード</b><span id="adminState" role="status" style="color:#71869b;font-weight:700">未認証</span></div>
-  <label><span>管理者トークン</span><input id="adminToken" type="password" autocomplete="off" maxlength="512" placeholder="RenderのADMIN_TOKENを入力"></label>
-  <div class="actions"><button class="btn primary" id="adminVerify" type="button">認証する</button><button class="btn soft" id="adminLogout" type="button" disabled>ログアウト</button></div>
-  <p class="note" id="adminNote" aria-live="polite">認証成功後、全年齢向け生成・編集のアプリ内回数制限を解除します。API料金・提供元の制限は適用されます。</p>
-</section>
-<div class="actions"><button class="btn primary" id="build">プロンプト作成</button><button class="btn soft" id="reset">リセット</button></div></section>
-<aside class="card"><div class="head"><h2><span class="step">02</span>生成結果</h2><span class="sub" id="apiStatus">接続確認中</span></div><div class="preview" id="preview"><div class="placeholder">YOUR NEXT<br>MASTERPIECE</div></div><div class="status" id="status">設定を入力してプロンプトを作成してください。</div><div class="rowtitle"><b>生成プロンプト</b><button class="copy" id="copy" disabled>コピー</button></div><textarea class="output" id="prompt" readonly placeholder="プロンプトがここに表示されます"></textarea><button class="btn primary wide" id="generate" disabled>☁ 画像を生成</button><div class="result-actions"><button class="btn soft" id="upscale" disabled>✧ 4倍高画質化</button><button class="btn soft" id="download" disabled>画像を保存</button></div>
-<div class="rowtitle"><b>画像編集・再生成</b></div><textarea id="editPrompt" rows="2" placeholder="例：背景を夕暮れの屋上に変更。キャラクターの顔と衣装は維持する"></textarea><div class="result-actions"><button class="btn soft" id="edit" disabled>選択画像を編集</button><button class="btn soft" id="regenerate" disabled>同じ設定で再生成</button></div>
-<div class="rowtitle"><b>マイギャラリー</b><button class="copy" id="clearGallery">履歴を消去</button></div><div id="gallery" style="display:grid;grid-template-columns:repeat(3,1fr);gap:7px"></div><p class="note">生成と高画質化にはサーバーにAPIキーを設定してください。生成・アップスケールのAPI料金やプロバイダー側のレート制限は適用されます。</p><details class="admin"><summary>開発者用：生成履歴を確認</summary><button class="btn soft wide" id="history">履歴を読み込む</button><pre id="historyOutput" style="white-space:pre-wrap;font-size:10px"></pre></details></aside></div></main><footer>非公式ファンメイドツール。Blue Archiveおよび関連キャラクターの権利は各権利者に帰属します。</footer>
-<script>
-let currentImage=null,currentPrompt="",students=[],gallery=[],verifiedToken="",authAttempt=0,upscaleAvailable=false;
-try {
-  const old=JSON.parse(localStorage.getItem("baGallery")||"[]");
-  if(Array.isArray(old)) gallery=old.filter(x=>x&&typeof x.image==="string"&&/^data:image\/(png|jpeg|webp);base64,/.test(x.image));
-} catch(e){console.warn("ギャラリーの読み込みに失敗しました。");}
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#e9f3ff">
+<title>Blue Archive FanArt AI v0.6</title>
+<link rel="stylesheet" href="/style.css">
+<script defer src="/storage.js"></script><script defer src="/app.js"></script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/"><span class="mark">✦</span><span>Blue Archive <b>FanArt AI</b><small>非公式ファンアート制作ツール · v0.6</small></span></a>
+  <nav><a href="#studio">制作</a><a href="#library">ギャラリー</a><a href="#developer">開発者</a></nav>
+  <button id="authShortcut" class="chip" type="button">未認証</button>
+</header>
+<main>
+  <section class="heading">
+    <div><h1>ファンアート制作スタジオ</h1><p id="apiStatus" role="status">サーバー接続中…</p></div>
+    <a class="quiet-link" href="#library">保存した作品を見る →</a>
+  </section>
+  <section id="developer" class="authbar panel" aria-label="開発者認証">
+    <div><h2>開発者モード</h2><p id="adminNote" role="status">秘密の管理者トークンで認証してください。</p></div>
+    <div class="auth-controls">
+      <label class="sr-only" for="adminToken">管理者トークン</label>
+      <input id="adminToken" type="password" autocomplete="off" maxlength="512" placeholder="ADMIN_TOKEN">
+      <button class="primary" id="adminVerify" type="button">認証する</button>
+      <button class="secondary" id="adminLogout" type="button" disabled>ログアウト</button>
+    </div>
+  </section>
 
-const $=id=>document.getElementById(id);
-function authState(message,success=false){
-  $("adminState").textContent=success?"開発者モード：有効":message;
-  $("adminState").style.color=success?"#17834b":"#71869b";
-  $("adminLogout").disabled=!verifiedToken&&!$("adminToken").value;
-}
-function clearAuth(){
-  authAttempt++;
-  verifiedToken="";
-  $("adminVerify").disabled=false;
-  authState("未認証");
-  $("adminNote").textContent="認証するとアプリ内の回数制限を解除します（API料金・安全性制限はそのまま）。";
-}
-$("adminToken").addEventListener("input",clearAuth);
-$("adminVerify").onclick=async()=>{
-  const token=$("adminToken").value.trim();
-  if(!token){$("adminNote").textContent="管理者トークンを入力してください。";return;}
-  verifiedToken="";
-  const attempt=++authAttempt;
-  authState("確認中");
-  $("adminVerify").disabled=true;
-  try{
-    const r=await fetch("/api/admin/status",{headers:{"x-admin-token":token},cache:"no-store"});
-    const data=await r.json();
-    if(attempt!==authAttempt)return;
-    if(!r.ok||!data.authenticated)throw Error(data.error||"管理者認証に失敗しました。");
-    verifiedToken=token;
-    $("adminToken").value=token;
-    authState("",true);
-    $("adminNote").textContent="認証成功。全年齢向け生成・編集のアプリ内回数制限なし。API料金・API側の上限は適用されます。";
-  }catch(e){
-    if(attempt!==authAttempt)return;
-    authState("認証失敗");
-    $("adminNote").textContent=e.message;
-  }finally{if(attempt===authAttempt)$("adminVerify").disabled=false;}
-};
-$("adminLogout").onclick=()=>{$("adminToken").value="";clearAuth();};
-function paidHeaders(){
-  if($("adminToken").value.trim()&&!verifiedToken)throw Error("先に開発者モードの「認証する」を押してください。");
-  return {"Content-Type":"application/json",...(verifiedToken?{"x-admin-token":verifiedToken}:{})};
-}
-async function paidResult(response){
-  const d=await response.json().catch(()=>({error:"サーバーの応答を確認できませんでした。"}));
-  if(response.status===401&&verifiedToken){clearAuth();$("adminNote").textContent="認証が失効しました。再認証してください。";}
-  if(!response.ok)throw Error(d.error||"処理に失敗しました。");
-  return d;
-}
+  <section id="studio" class="workspace">
+    <aside class="panel characters" aria-labelledby="catalog-title">
+      <div class="section-title"><h2 id="catalog-title">生徒データベース</h2><span class="meta" id="dbCount">読込中</span></div>
+      <label><span>生徒名・所属・部活</span><input id="dbSearch" type="search" placeholder="検索" autocomplete="off"></label>
+      <label><span>学園</span><select id="schoolFilter"><option value="">すべての学園</option></select></label>
+      <label><span>外見データ</span><select id="profileFilter"><option value="">すべて</option><option value="filled">メモあり</option><option value="empty">未入力</option></select></label>
+      <div id="studentGrid" class="student-list" aria-live="polite"></div>
+      <p class="muted" id="dbInfo">外見メモは確認・編集可能です。</p>
+      <button id="addCharacter" type="button" class="secondary full">＋ 名前・プロフィールを追加</button>
+      <details class="profile-tools"><summary>プロフィールのバックアップ</summary>
+        <p class="muted">編集したテキストデータをJSONで保存・読み込みできます。画像は含みません。</p>
+        <div class="actions"><button id="exportProfiles" class="secondary" type="button">書き出し</button><button id="importProfilesBtn" class="secondary" type="button">読み込み</button></div>
+        <input id="importProfilesFile" type="file" accept=".json,application/json" hidden>
+      </details>
+    </aside>
 
-$("pose").onchange=()=> $("poseCustom").classList.toggle("hidden",$("pose").value!=="自由指定");
-$("bg").onchange=()=> $("bgCustom").classList.toggle("hidden",$("bg").value!=="自由指定");
+    <section class="panel editor" aria-labelledby="editor-title">
+      <div class="section-title"><h2 id="editor-title">イラスト設定</h2><span id="selectedBadge" class="meta">未選択</span></div>
+      <div class="fields">
+        <label><span>キャラクター</span><input id="character" maxlength="80" placeholder="生徒一覧から選択、または名前を入力"></label>
+        <div class="two"><label><span>学園</span><input id="school" maxlength="100" placeholder="任意"></label><label><span>部活・所属</span><input id="club" maxlength="100" placeholder="任意"></label></div>
+      </div>
+      <details open class="section">
+        <summary><span>外見プロフィール</span><small id="profileStatus">編集可能</small></summary>
+        <p class="muted">髪・瞳・ヘイローなどの識別特徴を保存し、次回も使用できます。未確認の項目は空欄のままで構いません。</p>
+        <div class="two">
+          <label><span>髪色・髪型</span><input data-profile="hair" maxlength="220" placeholder="例：銀色、ショートヘア"></label>
+          <label><span>瞳・顔の特徴</span><input data-profile="eyes" maxlength="220" placeholder="例：青い瞳"></label>
+          <label><span>ヘイローの形・色</span><input data-profile="halo" maxlength="220" placeholder="形状や色"></label>
+          <label><span>特徴・アクセサリー</span><input data-profile="features" maxlength="220" placeholder="耳、眼鏡、髪飾りなど"></label>
+          <label><span>全身のシルエット</span><input data-profile="silhouette" maxlength="160" placeholder="自然な頭身・姿勢など"></label>
+          <label><span>基調色</span><input data-profile="palette" maxlength="160" placeholder="白、紺、青など"></label>
+        </div>
+        <label><span>通常衣装の外見メモ</span><textarea data-profile="outfit" maxlength="350" rows="2" placeholder="上着の形、配色、小物など、見えている服装の特徴"></textarea></label>
+        <div class="actions"><button id="saveProfile" type="button" class="secondary">プロフィールを保存</button><button id="resetProfile" type="button" class="text-button">メモを初期状態に戻す</button></div>
+        <p class="message" id="profileMessage" role="status"></p>
+        <div id="sourceNote" class="muted"></div>
+      </details>
+      <details class="section">
+        <summary><span>参考画像</span><small>任意</small></summary>
+        <div class="reference">
+          <div class="ref-preview" id="refPreview"><span>参考資料なし</span></div>
+          <div>
+            <label class="file-label" for="refFile">画像を選択</label><input id="refFile" type="file" accept="image/png,image/jpeg,image/webp" hidden>
+            <button id="removeRef" type="button" class="text-button">画像を外す</button>
+            <p class="muted">権利上利用できる全年齢向け画像（PNG/JPEG/WebP、10MB以内）。プロフィール保存でこのブラウザに保存します。</p>
+          </div>
+        </div>
+        <label class="check"><input id="useRef" type="checkbox" disabled><span>選択した参考画像を生成に利用する（安全確認後、画像APIへ送信）</span></label>
+        <label class="check"><input id="refConsent" type="checkbox" disabled><span>画像使用の権利があり、全年齢向けの素材であることを確認した</span></label>
+        <p class="muted">参考画像を使う場合はAPIキーにModerationsの権限が必要です。確認できない画像は送信しません。</p>
+      </details>
+      <details open class="section">
+        <summary><span>衣装・服装の詳細</span></summary>
+        <div class="two">
+          <label><span>登録衣装</span><select id="variant"><option value="">通常・自由指定</option></select></label>
+          <label><span>衣装タイプ</span><select id="outfit"><option>通常衣装</option><option>制服</option><option>私服</option><option>スポーツウェア</option><option>メイド風衣装</option><option>ドレス</option><option>コート</option><option>オリジナル衣装</option><option>ラッシュガード・水泳着</option></select></label>
+        </div>
+        <label><span>登録衣装の特徴メモ</span><input id="variantNote" maxlength="250" placeholder="選んだ衣装固有の色・小物"></label>
+        <div class="two">
+          <label><span>上着・トップス</span><input data-clothing="top" maxlength="180" placeholder="ジャケット、白いシャツなど"></label>
+          <label><span>ボトムス</span><input data-clothing="bottom" maxlength="180" placeholder="スカート、長ズボンなど"></label>
+          <label><span>重ね着・肌着</span><input data-clothing="layers" maxlength="180" placeholder="アンダーシャツ、カーディガンなど"></label>
+          <label><span>靴・靴下</span><input data-clothing="shoes" maxlength="180" placeholder="ローファー、青い靴下など"></label>
+          <label><span>色・素材</span><input data-clothing="fabric" maxlength="180" placeholder="紺色、綿、チェック柄など"></label>
+          <label><span>装飾・小物</span><input data-clothing="accessories" maxlength="180" placeholder="リボン、バッグなど"></label>
+        </div>
+        <p class="muted">全年齢向けの衣装デザインとして反映します。通常は見えない衣服を見せる指定はありません。</p>
+      </details>
+      <details open class="section">
+        <summary><span>シーン・画質</span></summary>
+        <div class="two">
+          <label><span>表情</span><select id="face"><option>自然な笑顔</option><option>満面の笑顔</option><option>真剣な表情</option><option>驚いた表情</option><option>穏やかな表情</option><option>クールな表情</option></select></label>
+          <label><span>ポーズ・構図</span><select id="pose"><option>自然な立ち姿、全身</option><option>手を振る、上半身</option><option>読書する</option><option>散歩する</option><option>カフェでくつろぐ</option><option>躍動感のあるアクション</option><option>自由指定</option></select></label>
+        </div>
+        <label id="poseWrap" hidden><span>ポーズの詳細</span><input id="poseCustom" maxlength="250"></label>
+        <label><span>背景</span><select id="background"><option>青空と学園都市</option><option>教室の窓辺</option><option>学園の屋上</option><option>公園・街並み</option><option>夕暮れの通学路</option><option>夜の街</option><option>白背景</option><option>自由指定</option></select></label>
+        <label id="bgWrap" hidden><span>背景の詳細</span><input id="bgCustom" maxlength="250"></label>
+        <div class="two">
+          <label><span>画面比率</span><select id="size"><option value="1024x1536">縦長 2:3</option><option value="1024x1024">正方形 1:1</option><option value="1536x1024">横長 3:2</option></select></label>
+          <label><span>生成品質</span><select id="quality"><option value="medium">標準（推奨）</option><option value="low">低（試作・節約）</option><option value="high">高（細部重視）</option></select></label>
+        </div>
+        <label><span>画風・ライティング</span><select id="style"><option>透明感のあるアニメ塗り・柔らかな日差し</option><option>丁寧なセル塗り・鮮やかな色彩</option><option>柔らかな光と空気感のあるイラスト</option><option>落ち着いた色調・夕暮れの光</option><option>繊細な線画・シンプルな背景</option></select></label>
+        <label><span>追加指示</span><textarea id="extra" rows="3" maxlength="500" placeholder="色味、季節、雰囲気など"></textarea></label>
+      </details>
+      <div class="actions editor-actions"><button id="build" type="button" class="secondary">指示を確認</button><button id="generate" type="button" class="primary">✦ 画像を生成</button><button id="reset" type="button" class="text-button">リセット</button></div>
+      <p class="muted">画像生成・編集にはAPI料金が発生します。標準画質から試すと費用を抑えられます。</p>
+    </section>
 
-async function loadStudents(){
- try{
- const r=await fetch("/api/students"); if(!r.ok)throw Error("DB取得失敗"); const d=await r.json(); students=d.students||[];
- $("dbCount").textContent=`${students.length}名＋衣装違い`;
- const schools=[...new Set(students.map(s=>s.school))].sort();
- $("schoolFilter").innerHTML='<option value="">すべての学校</option>'+schools.map(x=>`<option>${x}</option>`).join("");
- renderStudents();
- }catch(e){$("dbCount").textContent="DB読込エラー"}
-}
-function renderStudents(){
- const q=$("dbSearch").value.trim().toLowerCase(), school=$("schoolFilter").value;
- const list=students.filter(s=>(!school||s.school===school)&&(!q||(s.name+s.school+(s.aliases||[]).join("")).toLowerCase().includes(q)));
- $("studentGrid").innerHTML=list.slice(0,180).map(s=>`<button class="btn soft" style="text-align:left;min-height:48px" data-student="${s.id}"><b>${s.name}</b><br><small>${s.school}</small></button>`).join("")||'<p class="note">該当する生徒がいません。名前を直接入力できます。</p>';
- $("studentGrid").querySelectorAll("[data-student]").forEach(b=>b.onclick=()=>selectStudent(b.dataset.student));
-}
-function selectStudent(id){
- const s=students.find(x=>x.id===id); if(!s)return;
- $("char").value=s.name;
- $("variant").innerHTML='<option value="">通常・自由指定</option>'+s.variants.map(v=>`<option value="${v}">${v}</option>`).join("");
- if(s.variants.length)$("variant").value="";
- $("status").textContent=`${s.name}を選択しました（${s.school}）。`;
-}
-$("dbSearch").oninput=renderStudents;$("schoolFilter").onchange=renderStudents;
-$("char").oninput=()=>{const s=students.find(x=>x.name===$("char").value.trim());$("variant").innerHTML='<option value="">通常・自由指定</option>'+(s?s.variants.map(v=>`<option value="${v}">${v}</option>`).join(""):"");};
-function drawGallery(){
- $("gallery").innerHTML=gallery.slice(0,12).map((x,i)=>`<button class="btn soft" data-gallery="${i}" style="padding:3px;overflow:hidden"><img src="${x.image}" style="width:100%;height:86px;object-fit:cover;border-radius:7px"><small>${new Date(x.date).toLocaleDateString()}</small></button>`).join("");
- $("gallery").querySelectorAll("[data-gallery]").forEach(b=>b.onclick=()=>{const item=gallery[+b.dataset.gallery];currentImage=item.image;currentPrompt=typeof item.prompt==="string"?item.prompt:"";$("prompt").value=currentPrompt;$("generate").disabled=!currentPrompt;$("copy").disabled=!currentPrompt;$("preview").innerHTML=`<img src="${currentImage}">`;$("upscale").disabled=!upscaleAvailable;$("download").disabled=false;$("edit").disabled=false;$("regenerate").disabled=!currentPrompt;$("status").textContent="ギャラリー画像を選択しました。"});
-}
-function saveGallery(img){gallery.unshift({image:img,date:new Date().toISOString(),prompt:currentPrompt});gallery=gallery.slice(0,30);try{localStorage.setItem("baGallery",JSON.stringify(gallery));}catch(e){console.warn("ギャラリー容量不足",e);alert("画像は作成されましたが、ギャラリー容量が不足しています。画像を保存してください。");}drawGallery();}
-$("clearGallery").onclick=()=>{if(confirm("このブラウザのギャラリーを消去しますか？")){gallery=[];localStorage.removeItem("baGallery");drawGallery();}};
-$("edit").onclick=async()=>{if(!currentImage)return;const p=$("editPrompt").value.trim();if(!p){alert("編集内容を入力してください");return;}const b=$("edit");b.disabled=true;$("status").textContent="画像を編集しています…";try{const r=await fetch("/api/edit",{method:"POST",headers:paidHeaders(),body:JSON.stringify({image:currentImage,prompt:p})});const d=await paidResult(r);currentImage=d.images[0];$("preview").innerHTML=`<img src="${currentImage}">`;saveGallery(currentImage);$("status").textContent="画像編集が完了しました。";$("upscale").disabled=!upscaleAvailable;$("download").disabled=false;}catch(e){alert(e.message);$("status").textContent=e.message;}finally{b.disabled=false;}};
-$("regenerate").onclick=()=>$("generate").click();
-async function status(){try{const r=await fetch("/api/status");const s=await r.json();upscaleAvailable=!!s.upscaleConfigured;$("apiStatus").textContent=s.imageConfigured?(s.upscaleConfigured?"生成・4x接続済み":"生成接続済み / 4x未設定"):"APIキー未設定";}catch{$("apiStatus").textContent="サーバー未接続";}}
-loadStudents();drawGallery();status();
-$("build").onclick=()=>{let c=$("char").value.trim();if(!c){$("char").focus();return;}let pose=$("pose").value==="自由指定"?$("poseText").value:$("pose").value;let variant=$("variant").value;let bg=$("bg").value==="自由指定"?$("bgText").value:$("bg").value;const meta=students.find(s=>s.name===c);currentPrompt=[`${c}${variant?`（${variant}）`:""}のファンアート`,meta?`所属：${meta.school}`:"",`衣装：${variant||$("outfit").value}`,`表情：${$("face").value}`,`ポーズ・構図：${pose}`,`背景：${bg}`,"Blue Archiveの世界観に着想を得た高品質なアニメイラスト。透明感のある色彩、繊細な線画、自然なライティング、丁寧な陰影。","キャラクターの顔・髪型・衣装の特徴を一貫させ、手指と身体構造を自然に描写する。",$("extra").value].filter(Boolean).join("\n");$("prompt").value=currentPrompt;$("copy").disabled=false;$("generate").disabled=false;$("status").textContent="プロンプト作成済み。画像生成できます。";};
-$("copy").onclick=async()=>{await navigator.clipboard.writeText(currentPrompt);$("copy").textContent="コピー済み";setTimeout(()=>$("copy").textContent="コピー",1200)};
-$("generate").onclick=async()=>{const btn=$("generate");btn.disabled=true;$("status").textContent="クラウドで画像を生成しています…";try{const r=await fetch("/api/generate",{method:"POST",headers:paidHeaders(),body:JSON.stringify({prompt:currentPrompt,size:$("size").value,quality:$("quality").value,n:1})});const d=await paidResult(r);currentImage=d.images[0];$("preview").innerHTML=`<img src="${currentImage}" alt="生成画像">`;$("status").textContent="画像生成が完了しました。";saveGallery(currentImage);$("edit").disabled=false;$("regenerate").disabled=false;$("upscale").disabled=!upscaleAvailable;$("download").disabled=false;}catch(e){$("status").textContent=e.message;alert(e.message)}finally{btn.disabled=false}};
-$("upscale").onclick=async()=>{if(!currentImage)return;const btn=$("upscale");btn.disabled=true;$("status").textContent="4倍高画質化を実行中…";try{const r=await fetch("/api/upscale",{method:"POST",headers:paidHeaders(),body:JSON.stringify({image:currentImage})});const d=await paidResult(r);currentImage=d.image;$("preview").innerHTML=`<img src="${currentImage}" alt="4倍高画質化画像">`;$("status").textContent="4倍高画質化が完了しました。";$("download").disabled=false;}catch(e){$("status").textContent=e.message;alert(e.message)}finally{btn.disabled=false}};
-$("download").onclick=()=>{if(!currentImage)return;const a=document.createElement("a");a.href=currentImage;a.download="blue-archive-fanart.png";a.click()};
-$("history").onclick=async()=>{try{const r=await fetch("/api/history",{headers:paidHeaders()});const d=await r.json();if(!r.ok)throw Error(d.error);$("historyOutput").textContent=JSON.stringify(d.map(x=>({createdAt:x.createdAt,prompt:x.prompt})),null,2)}catch(e){$("historyOutput").textContent=e.message}};
-$("reset").onclick=()=>{["char","poseText","bgText","extra","prompt"].forEach(id=>$(id).value="");["outfit","face","pose","bg","size","quality"].forEach(id=>$(id).selectedIndex=0);$("poseCustom").classList.add("hidden");$("bgCustom").classList.add("hidden");$("copy").disabled=true;$("generate").disabled=true;$("upscale").disabled=true;$("download").disabled=true;currentImage=null;currentPrompt="";$("preview").innerHTML='<div class="placeholder">YOUR NEXT<br>MASTERPIECE</div>';$("status").textContent="設定を入力してプロンプトを作成してください。"};
-</script></body></html>
+    <aside class="panel result" aria-labelledby="result-title">
+      <div class="section-title"><h2 id="result-title">生成結果</h2><span class="meta" id="resultKind">未生成</span></div>
+      <div class="preview" id="preview"><div class="empty-image"><span>✦</span><p>生成した画像がここに表示されます</p></div></div>
+      <div id="imageMeta" class="image-meta"></div>
+      <div id="status" class="notice" role="status" aria-live="polite">キャラクターを選択して制作を始めましょう。</div>
+      <div id="saveNotice" class="message" role="status"></div>
+      <div class="actions result-actions"><button class="primary" id="download" type="button" disabled>画像を保存</button><button class="secondary" id="upscale" type="button" hidden disabled>4倍高画質化</button></div>
+      <p id="upscaleNote" class="muted">4倍高画質化：初期状態では無効（費用節約）</p>
+      <div class="section-title prompt-title"><h3>生成指示</h3><button class="text-button" type="button" id="copyPrompt" disabled>コピー</button></div>
+      <textarea id="prompt" readonly rows="8" placeholder="指示を確認すると表示します。"></textarea>
+      <div class="section edit-area">
+        <h3>画像編集・再生成</h3>
+        <label><span>編集指示</span><textarea id="editPrompt" rows="2" maxlength="500" placeholder="背景を夕暮れに変える。外見・衣装とポーズを維持する。"></textarea></label>
+        <div class="actions"><button class="secondary" id="edit" type="button" disabled>選択画像を編集</button><button class="secondary" id="regenerate" type="button" disabled>同じ設定で再生成</button></div>
+        <p class="muted">再生成は保存済みの生成設定を利用します。編集時は選択画像を元に変更します。</p>
+      </div>
+    </aside>
+  </section>
+
+  <section class="panel gallery-panel" id="library">
+    <div class="section-title"><div><h2>マイギャラリー</h2><p class="muted" id="galleryCount">読み込み中</p></div><button class="secondary" id="persistent" type="button">端末の保存を保護</button></div>
+    <div class="storage-line"><span id="storageUsage">端末の保存容量を確認中</span><span id="storageStatus"></span></div>
+    <div class="gallery-filters">
+      <label><span>作品を検索</span><input id="gallerySearch" type="search" placeholder="生徒名・指示内容"></label>
+      <label><span>キャラクター</span><select id="galleryCharacter"><option value="">すべて</option></select></label>
+      <label><span>種類</span><select id="galleryKind"><option value="">すべて</option><option value="generated">生成</option><option value="edited">編集</option><option value="upscaled">高画質化</option><option value="legacy">旧バージョン</option></select></label>
+      <label class="check favorite-filter"><input id="favoriteOnly" type="checkbox"><span>お気に入りのみ</span></label>
+    </div>
+    <div id="galleryGrid" class="gallery-grid"></div>
+    <div class="gallery-bottom"><div class="actions"><button id="pagePrev" class="secondary" type="button" disabled>前へ</button><span id="pageInfo"></span><button id="pageNext" class="secondary" type="button" disabled>次へ</button></div><button id="clearGallery" class="text-button danger" type="button">ギャラリーを消去</button></div>
+    <p class="muted" id="galleryNote">画像はこのブラウザのIndexedDBに保存します。端末・ブラウザ間の同期はなく、ブラウザデータの削除で失われるため大切な作品は個別に保存してください。</p>
+  </section>
+</main>
+<footer>本ツールは非公式のファンメイドアプリです。キャラクターや作品の権利は各権利者に帰属します。原作の画像そのものを複製する機能ではありません。</footer>
+</body>
+</html>

@@ -1,7 +1,7 @@
 {
   "updated": "2026-12-28",
-  "count": 140,
-  "coverage": "Curated selectable character records and known outfit variants; not an authoritative exhaustive 284-record export. Unknown school affiliations are kept separate instead of guessed.",
+  "count": 147,
+  "coverage": "暫定名簿：旧版の登録を継承し、一部氏名・所属を修正。外見は編集可能な出発点のメモであり、公式確認済みの全件データではありません。",
   "students": [
     {
       "id": "ba-001",
@@ -11,18 +11,30 @@
         "水着",
         "ライディング"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://sh-anime.shochiku.co.jp/bluearchive-anime/character/",
       "display": "砂狼シロコ",
-      "aliases": []
+      "aliases": [],
+      "club": "対策委員会",
+      "profile": {
+        "hair": "銀白色の髪、耳の横に短めの毛束",
+        "eyes": "青系",
+        "halo": "水色の幾何学的な輪",
+        "features": "狼のような耳、青系のスカーフ",
+        "palette": "白、紺、水色"
+      },
+      "profileStatus": "starter-note"
     },
     {
       "id": "ba-002",
       "name": "砂狼シロコ＊テラー",
       "school": "アビドス高等学校",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "砂狼シロコ＊テラー",
-      "aliases": []
+      "aliases": [],
+      "club": "対策委員会",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-003",
@@ -32,9 +44,18 @@
         "水着",
         "臨戦"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://sh-anime.shochiku.co.jp/bluearchive-anime/character/",
       "display": "小鳥遊ホシノ",
-      "aliases": []
+      "aliases": [],
+      "club": "対策委員会",
+      "profile": {
+        "hair": "淡い桃色の長い髪、頭頂の跳ね毛",
+        "eyes": "青と黄色系のオッドアイ",
+        "halo": "桃色系",
+        "features": "穏やかな雰囲気",
+        "palette": "桃色、白、青"
+      },
+      "profileStatus": "starter-note"
     },
     {
       "id": "ba-004",
@@ -43,9 +64,16 @@
       "variants": [
         "水着"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://sh-anime.shochiku.co.jp/bluearchive-anime/character/",
       "display": "十六夜ノノミ",
-      "aliases": []
+      "aliases": [],
+      "club": "対策委員会",
+      "profile": {
+        "hair": "明るい金髪、長め",
+        "eyes": "緑系",
+        "palette": "白、緑、黄色"
+      },
+      "profileStatus": "starter-note"
     },
     {
       "id": "ba-005",
@@ -55,9 +83,17 @@
         "正月",
         "水着"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://sh-anime.shochiku.co.jp/bluearchive-anime/character/",
       "display": "黒見セリカ",
-      "aliases": []
+      "aliases": [],
+      "club": "対策委員会",
+      "profile": {
+        "hair": "暗色の長い髪",
+        "eyes": "赤系",
+        "features": "猫のような耳",
+        "palette": "暗色、赤、白"
+      },
+      "profileStatus": "starter-note"
     },
     {
       "id": "ba-006",
@@ -66,9 +102,16 @@
       "variants": [
         "水着"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://sh-anime.shochiku.co.jp/bluearchive-anime/character/",
       "display": "奥空アヤネ",
-      "aliases": []
+      "aliases": [],
+      "club": "対策委員会",
+      "profile": {
+        "hair": "明るい茶系の短い髪",
+        "features": "赤系の眼鏡",
+        "palette": "赤、白、紺"
+      },
+      "profileStatus": "starter-note"
     },
     {
       "id": "ba-007",
@@ -78,9 +121,16 @@
         "正月",
         "ドレス"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://sh-anime.shochiku.co.jp/bluearchive-anime/character/",
       "display": "陸八魔アル",
-      "aliases": []
+      "aliases": [],
+      "club": "便利屋68",
+      "profile": {
+        "hair": "赤みのある長い髪",
+        "features": "角、落ち着いた赤系の配色",
+        "palette": "赤、黒、白"
+      },
+      "profileStatus": "starter-note"
     },
     {
       "id": "ba-008",
@@ -90,9 +140,16 @@
         "正月",
         "ドレス"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://sh-anime.shochiku.co.jp/bluearchive-anime/character/",
       "display": "鬼方カヨコ",
-      "aliases": []
+      "aliases": [],
+      "club": "便利屋68",
+      "profile": {
+        "hair": "白銀と暗色の髪",
+        "features": "角、パーカーなど落ち着いた小物",
+        "palette": "黒、白、灰色"
+      },
+      "profileStatus": "starter-note"
     },
     {
       "id": "ba-009",
@@ -101,9 +158,16 @@
       "variants": [
         "正月"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://sh-anime.shochiku.co.jp/bluearchive-anime/character/",
       "display": "浅黄ムツキ",
-      "aliases": []
+      "aliases": [],
+      "club": "便利屋68",
+      "profile": {
+        "hair": "淡い銀色の髪",
+        "features": "赤系の髪飾り",
+        "palette": "黒、赤、白"
+      },
+      "profileStatus": "starter-note"
     },
     {
       "id": "ba-010",
@@ -113,9 +177,15 @@
         "正月",
         "ドレス"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://sh-anime.shochiku.co.jp/bluearchive-anime/character/",
       "display": "伊草ハルカ",
-      "aliases": []
+      "aliases": [],
+      "club": "便利屋68",
+      "profile": {
+        "hair": "紫がかった短めの髪",
+        "palette": "紫、黒、白"
+      },
+      "profileStatus": "starter-note"
     },
     {
       "id": "ba-011",
@@ -125,9 +195,16 @@
         "水着",
         "ドレス"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://sh-anime.shochiku.co.jp/bluearchive-anime/character/",
       "display": "空崎ヒナ",
-      "aliases": []
+      "aliases": [],
+      "club": "風紀委員会",
+      "profile": {
+        "hair": "薄紫がかった長い髪",
+        "features": "角と翼、特徴的な頭上の輪",
+        "palette": "紫、黒、白"
+      },
+      "profileStatus": "starter-note"
     },
     {
       "id": "ba-012",
@@ -136,9 +213,12 @@
       "variants": [
         "ドレス"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://sh-anime.shochiku.co.jp/bluearchive-anime/character/",
       "display": "天雨アコ",
-      "aliases": []
+      "aliases": [],
+      "club": "風紀委員会",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-013",
@@ -147,9 +227,17 @@
       "variants": [
         "水着"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://sh-anime.shochiku.co.jp/bluearchive-anime/character/",
       "display": "銀鏡イオリ",
-      "aliases": []
+      "aliases": [],
+      "club": "風紀委員会",
+      "profile": {
+        "hair": "白銀色の長い髪を左右でまとめる",
+        "eyes": "赤系",
+        "features": "褐色の肌、尖った耳",
+        "palette": "黒、白、赤"
+      },
+      "profileStatus": "starter-note"
     },
     {
       "id": "ba-014",
@@ -158,9 +246,16 @@
       "variants": [
         "温泉"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://sh-anime.shochiku.co.jp/bluearchive-anime/character/",
       "display": "火宮チナツ",
-      "aliases": []
+      "aliases": [],
+      "club": "風紀委員会",
+      "profile": {
+        "hair": "暗めの桃色系の髪",
+        "features": "眼鏡",
+        "palette": "白、赤、黒"
+      },
+      "profileStatus": "starter-note"
     },
     {
       "id": "ba-015",
@@ -169,9 +264,12 @@
       "variants": [
         "水着"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "棗イロハ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-016",
@@ -180,135 +278,185 @@
       "variants": [
         "水着"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "丹花イブキ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-017",
       "name": "羽沼マコト",
       "school": "ゲヘナ学園",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "羽沼マコト",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-018",
       "name": "京極サツキ",
       "school": "ゲヘナ学園",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "京極サツキ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-019",
       "name": "下倉メグ",
       "school": "ゲヘナ学園",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "下倉メグ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-020",
       "name": "愛清フウカ",
       "school": "ゲヘナ学園",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "愛清フウカ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-021",
       "name": "牛牧ジュリ",
       "school": "ゲヘナ学園",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "牛牧ジュリ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-022",
       "name": "赤司ジュンコ",
       "school": "ゲヘナ学園",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "赤司ジュンコ",
-      "aliases": []
+      "aliases": [],
+      "club": "美食研究会",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-023",
       "name": "獅子堂イズミ",
       "school": "ゲヘナ学園",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "獅子堂イズミ",
-      "aliases": []
+      "aliases": [],
+      "club": "美食研究会",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-024",
       "name": "鰐渕アカリ",
       "school": "ゲヘナ学園",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "鰐渕アカリ",
-      "aliases": []
+      "aliases": [],
+      "club": "美食研究会",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-025",
       "name": "黒舘ハルナ",
       "school": "ゲヘナ学園",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "黒舘ハルナ",
-      "aliases": []
+      "aliases": [],
+      "club": "美食研究会",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-026",
       "name": "氷室セナ",
       "school": "ゲヘナ学園",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "氷室セナ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-027",
       "name": "和楽チセ",
-      "school": "ゲヘナ学園",
+      "school": "百鬼夜行連合学院",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "和楽チセ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-028",
       "name": "桐藤ナギサ",
       "school": "トリニティ総合学園",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "桐藤ナギサ",
-      "aliases": []
+      "aliases": [],
+      "club": "ティーパーティー",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-029",
       "name": "百合園セイア",
       "school": "トリニティ総合学園",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "百合園セイア",
-      "aliases": []
+      "aliases": [],
+      "club": "ティーパーティー",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-030",
       "name": "聖園ミカ",
       "school": "トリニティ総合学園",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "聖園ミカ",
-      "aliases": []
+      "aliases": [],
+      "club": "ティーパーティー",
+      "profile": {
+        "hair": "淡い桃色の長い髪",
+        "eyes": "金色系",
+        "features": "白系の翼",
+        "palette": "桃色、白、金"
+      },
+      "profileStatus": "starter-note"
     },
     {
       "id": "ba-031",
@@ -318,9 +466,12 @@
         "水着",
         "レーシング"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://sh-anime.shochiku.co.jp/bluearchive-anime/character/",
       "display": "阿慈谷ヒフミ",
-      "aliases": []
+      "aliases": [],
+      "club": "補習授業部",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-032",
@@ -330,9 +481,12 @@
         "水着",
         "レーシング"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "白洲アズサ",
-      "aliases": []
+      "aliases": [],
+      "club": "補習授業部",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-033",
@@ -341,9 +495,12 @@
       "variants": [
         "水着"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "浦和ハナコ",
-      "aliases": []
+      "aliases": [],
+      "club": "補習授業部",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-034",
@@ -352,9 +509,12 @@
       "variants": [
         "水着"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "下江コハル",
-      "aliases": []
+      "aliases": [],
+      "club": "補習授業部",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-035",
@@ -363,99 +523,132 @@
       "variants": [
         "水着"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "古関ウイ",
-      "aliases": []
+      "aliases": [],
+      "club": "図書委員会",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-036",
       "name": "若葉ヒナタ",
       "school": "トリニティ総合学園",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "若葉ヒナタ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-037",
       "name": "伊落マリー",
       "school": "トリニティ総合学園",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "伊落マリー",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-038",
       "name": "歌住サクラコ",
       "school": "トリニティ総合学園",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "歌住サクラコ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-039",
       "name": "剣先ツルギ",
       "school": "トリニティ総合学園",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "剣先ツルギ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-040",
       "name": "静山マシロ",
       "school": "トリニティ総合学園",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "静山マシロ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-041",
       "name": "守月スズミ",
       "school": "トリニティ総合学園",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "守月スズミ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-042",
       "name": "栗村アイリ",
       "school": "トリニティ総合学園",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "栗村アイリ",
-      "aliases": []
+      "aliases": [],
+      "club": "放課後スイーツ部",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-043",
       "name": "柚鳥ナツ",
       "school": "トリニティ総合学園",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "柚鳥ナツ",
-      "aliases": []
+      "aliases": [],
+      "club": "放課後スイーツ部",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-044",
       "name": "杏山カズサ",
       "school": "トリニティ総合学園",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "杏山カズサ",
-      "aliases": []
+      "aliases": [],
+      "club": "放課後スイーツ部",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-045",
       "name": "蒼森ミネ",
       "school": "トリニティ総合学園",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "蒼森ミネ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-046",
@@ -465,9 +658,15 @@
         "体操服",
         "パジャマ"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "早瀬ユウカ",
-      "aliases": []
+      "aliases": [],
+      "club": "セミナー",
+      "profile": {
+        "hair": "青紫色の長い髪、左右をまとめる",
+        "palette": "紺、白、青"
+      },
+      "profileStatus": "starter-note"
     },
     {
       "id": "ba-047",
@@ -476,9 +675,12 @@
       "variants": [
         "パジャマ"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "生塩ノア",
-      "aliases": []
+      "aliases": [],
+      "club": "セミナー",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-048",
@@ -487,18 +689,24 @@
       "variants": [
         "パジャマ"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "黒崎コユキ",
-      "aliases": []
+      "aliases": [],
+      "club": "セミナー",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-049",
       "name": "調月リオ",
       "school": "ミレニアムサイエンススクール",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "調月リオ",
-      "aliases": []
+      "aliases": [],
+      "club": "セミナー",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-050",
@@ -508,9 +716,16 @@
         "メイド",
         "臨戦"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "天童アリス",
-      "aliases": []
+      "aliases": [],
+      "club": "ゲーム開発部",
+      "profile": {
+        "hair": "暗色のとても長い髪",
+        "eyes": "青色系",
+        "palette": "青、白、黒"
+      },
+      "profileStatus": "starter-note"
     },
     {
       "id": "ba-051",
@@ -519,9 +734,16 @@
       "variants": [
         "メイド"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "才羽モモイ",
-      "aliases": []
+      "aliases": [],
+      "club": "ゲーム開発部",
+      "profile": {
+        "hair": "淡い金髪",
+        "features": "桃色系のゲーム用ヘッドセット",
+        "palette": "桃色、白"
+      },
+      "profileStatus": "starter-note"
     },
     {
       "id": "ba-052",
@@ -530,27 +752,40 @@
       "variants": [
         "メイド"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "才羽ミドリ",
-      "aliases": []
+      "aliases": [],
+      "club": "ゲーム開発部",
+      "profile": {
+        "hair": "淡い金髪",
+        "features": "緑色系のゲーム用ヘッドセット",
+        "palette": "緑、白"
+      },
+      "profileStatus": "starter-note"
     },
     {
       "id": "ba-053",
       "name": "花岡ユズ",
       "school": "ミレニアムサイエンススクール",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "花岡ユズ",
-      "aliases": []
+      "aliases": [],
+      "club": "ゲーム開発部",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-054",
       "name": "小塗マキ",
       "school": "ミレニアムサイエンススクール",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "小塗マキ",
-      "aliases": []
+      "aliases": [],
+      "club": "ヴェリタス",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-055",
@@ -560,9 +795,12 @@
         "バニーガール",
         "制服"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "美甘ネル",
-      "aliases": []
+      "aliases": [],
+      "club": "C&C",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-056",
@@ -572,9 +810,12 @@
         "バニーガール",
         "制服"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "角楯カリン",
-      "aliases": []
+      "aliases": [],
+      "club": "C&C",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-057",
@@ -584,9 +825,12 @@
         "バニーガール",
         "制服"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "一之瀬アスナ",
-      "aliases": []
+      "aliases": [],
+      "club": "C&C",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-058",
@@ -596,18 +840,24 @@
         "バニーガール",
         "臨戦"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "飛鳥馬トキ",
-      "aliases": []
+      "aliases": [],
+      "club": "C&C",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-059",
       "name": "各務チヒロ",
       "school": "ミレニアムサイエンススクール",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "各務チヒロ",
-      "aliases": []
+      "aliases": [],
+      "club": "ヴェリタス",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-060",
@@ -616,45 +866,60 @@
       "variants": [
         "臨戦"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "明星ヒマリ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-061",
       "name": "音瀬コタマ",
       "school": "ミレニアムサイエンススクール",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "音瀬コタマ",
-      "aliases": []
+      "aliases": [],
+      "club": "ヴェリタス",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-062",
       "name": "豊見コトリ",
       "school": "ミレニアムサイエンススクール",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "豊見コトリ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-063",
       "name": "白石ウタハ",
       "school": "ミレニアムサイエンススクール",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "白石ウタハ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-064",
       "name": "猫塚ヒビキ",
       "school": "ミレニアムサイエンススクール",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "猫塚ヒビキ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-065",
@@ -664,18 +929,26 @@
         "バニーガール",
         "制服"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "室笠アカネ",
-      "aliases": []
+      "aliases": [],
+      "club": "C&C",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-066",
-      "name": "伊草ハレ",
+      "name": "小鈎ハレ",
       "school": "ミレニアムサイエンススクール",
       "variants": [],
-      "source": "community-wiki-verified-name",
-      "display": "伊草ハレ",
-      "aliases": []
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
+      "display": "小鈎ハレ",
+      "aliases": [
+        "伊草ハレ"
+      ],
+      "club": "ヴェリタス",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-067",
@@ -685,9 +958,12 @@
         "水着",
         "臨戦"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "和泉元エイミ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-068",
@@ -696,9 +972,15 @@
       "variants": [
         "水着"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "久田イズナ",
-      "aliases": []
+      "aliases": [],
+      "club": "忍術研究部",
+      "profile": {
+        "features": "狐のような耳と尻尾",
+        "palette": "白、赤、黒"
+      },
+      "profileStatus": "starter-note"
     },
     {
       "id": "ba-069",
@@ -707,9 +989,12 @@
       "variants": [
         "水着"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "千鳥ミチル",
-      "aliases": []
+      "aliases": [],
+      "club": "忍術研究部",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-070",
@@ -718,18 +1003,24 @@
       "variants": [
         "ドレス"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "大野ツクヨ",
-      "aliases": []
+      "aliases": [],
+      "club": "忍術研究部",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-071",
       "name": "桑上カホ",
       "school": "百鬼夜行連合学院",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "桑上カホ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-072",
@@ -738,9 +1029,12 @@
       "variants": [
         "水着"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "河和シズコ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-073",
@@ -749,18 +1043,24 @@
       "variants": [
         "ガイド"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "春日ツバキ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-074",
       "name": "水羽ミモリ",
       "school": "百鬼夜行連合学院",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "水羽ミモリ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-075",
@@ -769,9 +1069,12 @@
       "variants": [
         "水着"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "桐生キキョウ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-076",
@@ -780,27 +1083,36 @@
       "variants": [
         "水着"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "御稜ナグサ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-077",
       "name": "不破レンゲ",
       "school": "百鬼夜行連合学院",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "不破レンゲ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-078",
       "name": "朝比奈フィーナ",
       "school": "百鬼夜行連合学院",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "朝比奈フィーナ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-079",
@@ -809,18 +1121,27 @@
       "variants": [
         "水着"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "狐坂ワカモ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {
+        "features": "狐のような耳、狐面のモチーフ",
+        "palette": "赤、白、黒"
+      },
+      "profileStatus": "starter-note"
     },
     {
       "id": "ba-080",
       "name": "風巻トウカ",
       "school": "百鬼夜行連合学院",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "風巻トウカ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-081",
@@ -829,9 +1150,12 @@
       "variants": [
         "温泉"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "連河チェリノ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-082",
@@ -840,9 +1164,12 @@
       "variants": [
         "水着"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "池倉マリナ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-083",
@@ -851,9 +1178,12 @@
       "variants": [
         "温泉"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "間宵シグレ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-084",
@@ -862,72 +1192,96 @@
       "variants": [
         "チャイナ"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "佐城トモエ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-085",
       "name": "安守ミノリ",
       "school": "レッドウィンター連邦学園",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "安守ミノリ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-086",
       "name": "メル",
       "school": "レッドウィンター連邦学園",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "メル",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-087",
       "name": "モミジ",
       "school": "レッドウィンター連邦学園",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "モミジ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-088",
       "name": "ヤクモ",
       "school": "レッドウィンター連邦学園",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "ヤクモ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-089",
       "name": "ニコ",
       "school": "レッドウィンター連邦学園",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "ニコ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-090",
       "name": "クルミ",
       "school": "レッドウィンター連邦学園",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "クルミ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-091",
       "name": "レイ",
       "school": "レッドウィンター連邦学園",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "レイ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-092",
@@ -936,36 +1290,50 @@
       "variants": [
         "水着"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "竜華キサキ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-093",
       "name": "近衛ミナ",
       "school": "山海経高級中学校",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "近衛ミナ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-094",
       "name": "朱城ルミ",
       "school": "山海経高級中学校",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "朱城ルミ",
-      "aliases": []
+      "aliases": [
+        "ルミ"
+      ],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-095",
       "name": "鹿山レイジョ",
       "school": "山海経高級中学校",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "鹿山レイジョ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-096",
@@ -974,18 +1342,12 @@
       "variants": [
         "私服"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "薬子サヤ",
-      "aliases": []
-    },
-    {
-      "id": "ba-097",
-      "name": "ルミ",
-      "school": "山海経高級中学校",
-      "variants": [],
-      "source": "community-wiki-verified-name",
-      "display": "ルミ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-098",
@@ -994,9 +1356,12 @@
       "variants": [
         "水着"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "月雪ミヤコ",
-      "aliases": []
+      "aliases": [],
+      "club": "RABBIT小隊",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-099",
@@ -1005,9 +1370,12 @@
       "variants": [
         "水着"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "空井サキ",
-      "aliases": []
+      "aliases": [],
+      "club": "RABBIT小隊",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-100",
@@ -1016,27 +1384,36 @@
       "variants": [
         "水着"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "霞沢ミユ",
-      "aliases": []
+      "aliases": [],
+      "club": "RABBIT小隊",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-101",
       "name": "風倉モエ",
       "school": "SRT特殊学園",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "風倉モエ",
-      "aliases": []
+      "aliases": [],
+      "club": "RABBIT小隊",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-102",
       "name": "七度ユキノ",
       "school": "SRT特殊学園",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "七度ユキノ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-103",
@@ -1045,9 +1422,12 @@
       "variants": [
         "水着"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "中務キリノ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-104",
@@ -1056,27 +1436,36 @@
       "variants": [
         "水着"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "合歓垣フブキ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-105",
       "name": "尾刃カンナ",
       "school": "ヴァルキューレ警察学校",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "尾刃カンナ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-106",
       "name": "高嶺",
       "school": "ヴァルキューレ警察学校",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "高嶺",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-107",
@@ -1085,18 +1474,24 @@
       "variants": [
         "水着"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "秤アツコ",
-      "aliases": []
+      "aliases": [],
+      "club": "アリウススクワッド",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-108",
       "name": "戒野ミサキ",
       "school": "アリウス分校",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "戒野ミサキ",
-      "aliases": []
+      "aliases": [],
+      "club": "アリウススクワッド",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-109",
@@ -1105,30 +1500,41 @@
       "variants": [
         "水着"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "槌永ヒヨリ",
-      "aliases": []
+      "aliases": [],
+      "club": "アリウススクワッド",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-110",
-      "name": "剣先サオリ",
+      "name": "錠前サオリ",
       "school": "アリウス分校",
       "variants": [
         "水着",
         "ドレス"
       ],
-      "source": "community-wiki-verified-name",
-      "display": "剣先サオリ",
-      "aliases": []
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
+      "display": "錠前サオリ",
+      "aliases": [
+        "剣先サオリ"
+      ],
+      "club": "アリウススクワッド",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-111",
       "name": "内海アオバ",
       "school": "ハイランダー鉄道学園",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "内海アオバ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-112",
@@ -1137,9 +1543,12 @@
       "variants": [
         "制服"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "橘ヒカリ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-113",
@@ -1148,252 +1557,450 @@
       "variants": [
         "制服"
       ],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "橘ノゾミ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-114",
       "name": "初音ミク",
       "school": "その他・所属未確認",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "初音ミク",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-115",
       "name": "佐天涙子",
       "school": "その他・所属未確認",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "佐天涙子",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-116",
       "name": "食蜂操祈",
       "school": "その他・所属未確認",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "食蜂操祈",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-117",
       "name": "マミ",
       "school": "その他・所属未確認",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "マミ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-118",
       "name": "イクミ",
       "school": "その他・所属未確認",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "イクミ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-119",
-      "name": "シミコ",
-      "school": "その他・所属未確認",
+      "name": "円堂シミコ",
+      "school": "トリニティ総合学園",
       "variants": [],
-      "source": "community-wiki-verified-name",
-      "display": "シミコ",
-      "aliases": []
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
+      "display": "円堂シミコ",
+      "aliases": [
+        "シミコ"
+      ],
+      "club": "図書委員会",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-120",
       "name": "シノン",
       "school": "その他・所属未確認",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "シノン",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-121",
       "name": "エリ",
       "school": "その他・所属未確認",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "エリ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-122",
       "name": "エリカ",
       "school": "その他・所属未確認",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "エリカ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-123",
       "name": "エリナ",
       "school": "その他・所属未確認",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "エリナ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-124",
       "name": "オトギ",
       "school": "その他・所属未確認",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "オトギ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-125",
       "name": "アオバ",
       "school": "その他・所属未確認",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "アオバ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-126",
-      "name": "カエデ",
-      "school": "その他・所属未確認",
+      "name": "勇美カエデ",
+      "school": "百鬼夜行連合学院",
       "variants": [],
-      "source": "community-wiki-verified-name",
-      "display": "カエデ",
-      "aliases": []
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
+      "display": "勇美カエデ",
+      "aliases": [
+        "カエデ"
+      ],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-127",
       "name": "カノエ",
       "school": "その他・所属未確認",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "カノエ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-128",
       "name": "カノン",
       "school": "その他・所属未確認",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "カノン",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-129",
-      "name": "ココナ",
-      "school": "その他・所属未確認",
+      "name": "春原ココナ",
+      "school": "山海経高級中学校",
       "variants": [],
-      "source": "community-wiki-verified-name",
-      "display": "ココナ",
-      "aliases": []
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
+      "display": "春原ココナ",
+      "aliases": [
+        "ココナ"
+      ],
+      "club": "梅花園",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-130",
       "name": "ココロ",
       "school": "その他・所属未確認",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "ココロ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-131",
       "name": "コトネ",
       "school": "その他・所属未確認",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "コトネ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-132",
       "name": "コノカ",
       "school": "その他・所属未確認",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "コノカ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-133",
       "name": "スバル",
       "school": "その他・所属未確認",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "スバル",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-134",
       "name": "タカネ",
       "school": "その他・所属未確認",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "タカネ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-135",
       "name": "ツムギ",
       "school": "その他・所属未確認",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "ツムギ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-136",
       "name": "ニヤ",
       "school": "その他・所属未確認",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "ニヤ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-137",
       "name": "ラブ",
       "school": "その他・所属未確認",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "ラブ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-138",
       "name": "フユ",
       "school": "その他・所属未確認",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "フユ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-139",
       "name": "ウララ",
       "school": "その他・所属未確認",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "ウララ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
     },
     {
       "id": "ba-140",
       "name": "アンナ",
       "school": "その他・所属未確認",
       "variants": [],
-      "source": "community-wiki-verified-name",
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
       "display": "アンナ",
-      "aliases": []
+      "aliases": [],
+      "club": "",
+      "profile": {},
+      "profileStatus": "unfilled"
+    },
+    {
+      "id": "ba-new-140",
+      "name": "春原シュン",
+      "display": "春原シュン",
+      "school": "山海経高級中学校",
+      "club": "梅花園",
+      "variants": [],
+      "aliases": [],
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
+      "profile": {},
+      "profileStatus": "unfilled"
+    },
+    {
+      "id": "ba-new-141",
+      "name": "鷲見セリナ",
+      "display": "鷲見セリナ",
+      "school": "トリニティ総合学園",
+      "club": "救護騎士団",
+      "variants": [],
+      "aliases": [],
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
+      "profile": {},
+      "profileStatus": "unfilled"
+    },
+    {
+      "id": "ba-new-142",
+      "name": "朝顔ハナエ",
+      "display": "朝顔ハナエ",
+      "school": "トリニティ総合学園",
+      "club": "救護騎士団",
+      "variants": [],
+      "aliases": [],
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
+      "profile": {},
+      "profileStatus": "unfilled"
+    },
+    {
+      "id": "ba-new-143",
+      "name": "宇沢レイサ",
+      "display": "宇沢レイサ",
+      "school": "トリニティ総合学園",
+      "club": "トリニティ自警団",
+      "variants": [],
+      "aliases": [],
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
+      "profile": {},
+      "profileStatus": "unfilled"
+    },
+    {
+      "id": "ba-new-144",
+      "name": "伊原木ヨシミ",
+      "display": "伊原木ヨシミ",
+      "school": "トリニティ総合学園",
+      "club": "放課後スイーツ部",
+      "variants": [],
+      "aliases": [],
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
+      "profile": {},
+      "profileStatus": "unfilled"
+    },
+    {
+      "id": "ba-new-145",
+      "name": "乙花スミレ",
+      "display": "乙花スミレ",
+      "school": "ミレニアムサイエンススクール",
+      "club": "トレーニング部",
+      "variants": [],
+      "aliases": [],
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
+      "profile": {},
+      "profileStatus": "unfilled"
+    },
+    {
+      "id": "ba-new-146",
+      "name": "アロナ",
+      "display": "アロナ",
+      "school": "その他・所属未確認",
+      "club": "",
+      "variants": [],
+      "aliases": [],
+      "source": "https://sh-anime.shochiku.co.jp/bluearchive-anime/character/",
+      "profile": {
+        "hair": "淡い水色の短い髪",
+        "palette": "水色、白、青"
+      },
+      "profileStatus": "starter-note"
+    },
+    {
+      "id": "ba-new-147",
+      "name": "プラナ",
+      "display": "プラナ",
+      "school": "その他・所属未確認",
+      "club": "",
+      "variants": [],
+      "aliases": [],
+      "source": "https://bluearchive.wikiru.jp/index.php?キャラクター一覧=",
+      "profile": {
+        "hair": "淡い銀色系の髪",
+        "palette": "黒、白、灰色"
+      },
+      "profileStatus": "starter-note"
     }
+  ],
+  "profileCount": 21,
+  "sourceNotes": [
+    "https://sh-anime.shochiku.co.jp/bluearchive-anime/character/",
+    "https://bluearchive.jp/character",
+    "https://bluearchive.wikiru.jp/index.php?キャラクター一覧="
   ]
 }

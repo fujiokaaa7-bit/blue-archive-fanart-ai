@@ -1,32 +1,54 @@
-# Blue Archive FanArt AI v0.5 — Render deployment starter
+# Blue Archive FanArt AI v0.6 更新パック
 
-## Windows 11 local run
-1. Install Node.js 22 LTS from https://nodejs.org/
-2. Extract this folder.
-3. In this folder, copy `.env.example` to `.env`.
-4. Edit `.env` and add your OpenAI API key, Replicate API token, and a long random ADMIN_TOKEN.
-5. Open PowerShell in the folder and run `npm install`, then `npm start`.
-6. Visit http://localhost:3000
+この更新は、既にRenderで稼働している v0.5.1 に対して行います。新規アプリやAPIキーの再発行は不要です。本パックには秘密のAPIキーは含まれていません。
 
-## Public deployment (Render + GitHub)
-1. Create a GitHub account and a NEW private repository.
-2. Upload the contents of this folder to the repository root. Do NOT upload `.env` or node_modules.
-3. Create a Render account and connect GitHub.
-4. Render Dashboard > New > Web Service > select the repository.
-5. Use Node runtime, Build Command `npm install`, Start Command `npm start`.
-6. Add Environment Variables: OPENAI_API_KEY, REPLICATE_API_TOKEN, ADMIN_TOKEN, OPENAI_IMAGE_MODEL=gpt-image-2.5-flare.
-7. Deploy. Open the `onrender.com` URL after the service reports Live.
+## 1. GitHubへの反映（Windows）
+1. ZIPを右クリックし「すべて展開」します。
+2. 既存のGitHubリポジトリの変更履歴を確認し、現在の版を戻せる状態にします。
+3. リポジトリの「Upload files」画面を開きます。
+   https://github.com/fujiokaaa7-bit/blue-archive-fanart-ai/upload/main
+4. 展開フォルダから server.js、public フォルダ、data フォルダを同時にドラッグ＆ドロップします。
+5. 次の6ファイルが正しいパスになっていることを確認してから、Commit changesを1回押します。
 
-`render.yaml` contains the same settings for Render Blueprint deployment.
-Free Render services may sleep after inactivity. Use a paid instance for an always-on public service. Persistent storage is not configured in this starter; local gallery is browser-local, server history is ephemeral. Add persistent storage/database before relying on server history.
+- server.js（リポジトリルート）
+- public/index.html
+- public/app.js
+- public/storage.js
+- public/style.css
+- data/students.json
 
-## Security
-- `.env` is excluded by `.gitignore`. Never commit or share API keys.
-- Public image endpoints have a basic IP rate limit of 8 requests/hour. Admin requests with `x-admin-token` bypass this app-level limiter. This is only a basic guard, not a full user-account or billing system.
-- Public unlimited usage is NOT safe: provider charges are billed to the owner. Never expose the admin token to visitors.
-- App-level developer unlimited use does not override provider quotas, pricing, rate limits, or hosting limits.
-- Add authentication, stronger abuse protection, persistent object storage, and content moderation before large-scale public launch.
+README.mdは説明書です。既存の package.json、render.yaml、環境変数はそのままで大丈夫です。
+GitHubに .env、OpenAIのキー、Replicateのトークン、ADMIN_TOKENはアップロードしないでください。
 
-## API providers
-- OpenAI image model default: `gpt-image-2.5-flare`. Confirm availability and pricing in your OpenAI project.
-- Replicate upscaler: `nightmareai/real-esrgan`, scale=4.
+6. Renderの管理画面で最新のデプロイがLiveになるまで待ちます。
+7. https://blue-archive-fanart-ai.onrender.com/ を開き、Ctrl+F5で更新します。
+8. 画面に「v0.6」と表示されていることを確認します。管理者トークンはPC上でのみコピーし、開発者モードで再認証します。写真やチャットに送らないでください。
+
+## 2. 新しい機能
+- 開発者認証成功後はアプリ独自の生成回数制限なし。API料金、提供元の上限、安全性制限、混雑時の同時実行制限は適用されます。
+- 147件の暫定キャラクター名簿（旧版140件を継承し一部の名前・所属を見直し、項目を追加）。全生徒・全衣装を網羅した公式確認済みデータベースではありません。
+- 外見メモの出発点21件。髪・瞳・ヘイロー・特徴・シルエット・基調色・通常衣装を編集し、ブラウザ内に生徒別で保存できます。未登録キャラクターを追加、JSONでプロフィールをバックアップできます。
+- 衣装、上着、ボトムス、通常の重ね着・肌着、靴、色、素材、装飾の全年齢向け設定。露骨な表現のための機能はありません。
+- 参考画像をローカル保存し、明示的な同意を得た場合のみ生成に使用できます。利用権限を持つ全年齢向け素材のみ選択してください。原作イラストそのものの複製をする機能ではありません。
+- 画像を用いて生成するときは、安全確認のため OpenAI APIキーのModerationsリクエスト権限が必要です。現在登録されているキーがImages専用の場合は確認が失敗し、その画像は生成APIに送信されません。テキストのみの通常生成、新版で生成した画像の編集は従来のImages権限で利用できる設計です。参照画像の利用は任意です。
+- 生成・編集・再生成、画像の保存、元作品の確認。
+- IndexedDBに画像本体をBlobで保存。作品を生徒・種類・お気に入りで検索、ページ移動、元画像・編集後の管理、個別ダウンロード、設定復元。旧版localStorageギャラリーからの移行は保存成功を確認してから旧データの削除を試みます。一部失敗した場合は旧データを保持します。
+- 保存はブラウザごと。クラウド容量課金は増えませんが、端末・ブラウザによって保存可能容量は異なります。必ず大切な画像は個別にダウンロードしてください。
+
+## 3. 費用と公開範囲
+v0.6の初期状態では4倍高画質化を無効にしました。機能を再度利用する場合、Renderの環境変数に ENABLE_UPSCALE=true を設定し、既存のReplicate設定が利用可能なことを確認してください。高画質化は有料の可能性があります。高画質化済み画像を再編集する場合は10MB以内の元画像を使用します。
+
+一般公開で予期しないAPI料金が発生しないよう、初期状態では生成・編集を認証済み開発者だけに限定しています（名簿・画面・ローカルギャラリーはインターネット上で表示可能）。一般利用を希望する場合は、費用負担を確認したうえで、Renderに ALLOW_PUBLIC_GENERATION=true を設定します。通常利用は1時間8回/IP、一般全体24回/時のプロセス内制限があります。これは外部APIの請求上限ではなく、サーバー再起動時はリセットされます。開発者認証は一般利用枠とは別です。
+
+## 4. データの参照先
+- アニメ公式のキャラクター一覧: https://sh-anime.shochiku.co.jp/bluearchive-anime/character/
+- ゲーム公式のキャラクター一覧: https://bluearchive.jp/character
+- コミュニティ名簿の参照先: https://bluearchive.wikiru.jp/index.php?キャラクター一覧=
+- 参照画像の安全確認API: https://developers.openai.com/api/docs/guides/moderation
+
+名簿の所属・衣装には未確認の項目が残っています。外見メモは公式の設定画を転載したものではなく、編集用の独自の短い参考メモです。原作再現の精度は生成モデルと入力情報に依存し、完全一致は保証できません。
+
+## 5. 開発・テスト結果
+実装したサーバーをローカルで起動し、外部APIの代わりに模擬応答を利用して、認証、管理者12回以上の連続生成、一般制限、画像生成/編集API形式、安全確認・拒否、4倍OFF、名簿147件、署名済み画像の再編集を検証しました。
+フロントエンドは構文検査、シミュレーションDOMでの初期化・認証・画像生成/編集/再生成、IndexedDB相当の模擬トランザクションによる保存・お気に入り・容量超過時のロールバック・旧ギャラリー移行を確認しました。
+実際のブラウザでのレイアウト、IndexedDBの端末依存の挙動、本番Renderでの実API生成、参考画像生成、既存ギャラリーの移行は未確認です。実際のデプロイ後に順番に確認をお願いします。
