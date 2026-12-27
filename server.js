@@ -196,6 +196,18 @@ function createServer({env=process.env,fetcher=globalThis.fetch,recordHistory=tr
   });
   return res.end("google-site-verification: googled94fe73db535e61c.html");
 }
+if (p === "/sitemap.xml") {
+  res.writeHead(200, {
+    "Content-Type": "application/xml; charset=utf-8"
+  });
+  return res.end(`<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://blue-archive-fanart-ai.onrender.com/</loc>
+  </url>
+</urlset>`);
+}
+   
       return json(res,404,{error:"ページが見つかりません。"});
     }catch(e){if(!res.headersSent)json(res,e.status||500,{error:e.status?e.message:"処理に失敗しました。時間をおいて再度お試しください。"});else res.end();if(!e.status)console.error("request failed",e.name);}
   });
