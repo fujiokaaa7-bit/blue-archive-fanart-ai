@@ -38,6 +38,13 @@ function safePrompt(p){
   return null;
 }
 app.get("/health",(req,res)=>res.status(200).send("ok"));
+app.get("/api/students", (req, res) => {
+  res.sendFile(path.join(__dirname, "data", "students.json"));
+});
+
+app.get("/data/students.json", (req, res) => {
+  res.sendFile(path.join(__dirname, "data", "students.json"));
+});
 app.get("/api/status",(req,res)=>{
   res.json({
     imageConfigured:!!process.env.OPENAI_API_KEY,
