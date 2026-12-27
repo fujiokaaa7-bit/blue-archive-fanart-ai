@@ -63,4 +63,5 @@ $("upscale").onclick=async()=>{if(!currentImage)return;const btn=$("upscale");bt
 $("download").onclick=()=>{if(!currentImage)return;const a=document.createElement("a");a.href=currentImage;a.download="blue-archive-fanart.png";a.click()};
 $("history").onclick=async()=>{try{const r=await fetch("/api/history",{headers:{"x-admin-token":$("adminToken").value}});const d=await r.json();if(!r.ok)throw Error(d.error);$("historyOutput").textContent=JSON.stringify(d.map(x=>({createdAt:x.createdAt,prompt:x.prompt})),null,2)}catch(e){$("historyOutput").textContent=e.message}};
 $("reset").onclick=()=>{["char","poseText","bgText","extra","prompt"].forEach(id=>$(id).value="");["outfit","face","pose","bg","size","quality"].forEach(id=>$(id).selectedIndex=0);$("poseCustom").classList.add("hidden");$("bgCustom").classList.add("hidden");$("copy").disabled=true;$("generate").disabled=true;$("upscale").disabled=true;$("download").disabled=true;currentImage=null;currentPrompt="";$("preview").innerHTML='<div class="placeholder">YOUR NEXT<br>MASTERPIECE</div>';$("status").textContent="設定を入力してプロンプトを作成してください。"};
+loadStudents();
 </script></body></html>
