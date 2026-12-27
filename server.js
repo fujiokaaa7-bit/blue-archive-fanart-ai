@@ -59,15 +59,20 @@ app.post("/api/generate",async(req,res)=>{
   const invalid=safePrompt(prompt); if(invalid) return res.status(400).json({error:invalid});
   if(!process.env.OPENAI_API_KEY) return res.status(503).json({error:"OPENAI_API_KEY が未設定です。.env にAPIキーを設定してください。"});
   try{
-    const form=new FormData();
-    form.append("model",process.env.OPENAI_IMAGE_MODEL||"gpt-image-2.5-flare");
-    form.append("prompt",prompt);
-    form.append("size",["1024x1024","1024x1536","1536x1024"].includes(size)?size:"1024x1536");
-    form.append("quality",["low","medium","high"].includes(quality)?quality:"high");
-    form.append("n",String(Math.min(1,Math.max(1,Number(n)||1))));
-    const response=await fetch("https://api.openai.com/v1/images/generations",{
-      method:"POST",headers:{Authorization:`Bearer ${process.env.OPENAI_API_KEY}`},body:form
-    });
+    const response = await fetch("https://api.openai.com/v1/images/generations", {
+  method: "POST",
+  headers: {
+    "Authorization": `Bearer ${process.env.OPENAI_API_KEY}`,
+    "Content-Type": "application/json"
+  },
+  body: JSON.stringify({
+    model: process.env.OPENAI_IMAGE_MODEL || "gpt-image-2.5-flare",
+    prompt: prompt,
+    size: ["1024x1024", "1024x1536", "1536x1024"].includes(size) ? size : "1024x1536",
+    quality: ["low", "medium", "high"].includes(quality) ? quality : "high",
+    n: 1
+  })
+});
     const result=await response.json();
     if(!response.ok) return res.status(response.status).json({error:result.error?.message||"画像生成APIエラー"});
     const images=(result.data||[]).map(x=>x.b64_json?`data:image/png;base64,${x.b64_json}`:x.url).filter(Boolean);
