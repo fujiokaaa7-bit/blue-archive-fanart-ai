@@ -117,7 +117,16 @@ function createServer({env=process.env,fetcher=globalThis.fetch,recordHistory=tr
         if(p==="/api/status")return json(res,200,{version:"0.6",imageConfigured:!!env.OPENAI_API_KEY,upscaleConfigured:upscaleEnabled,admin:isAdmin(req),adminConfigured:tokenValid,publicGeneration:publicPaid,referenceEnabled:!!env.OPENAI_API_KEY,moderationRequiredForUploads:true,model,developerUnlimited:true});
         if(p==="/api/admin/status"){if(!isAdmin(req))return json(res,401,{authenticated:false,error:tokenValid?"管理者トークンが正しくありません。":"サーバーのADMIN_TOKENが未設定、または短すぎます。"});return json(res,200,{authenticated:true,unlimitedAppQuota:true});}
         if(p==="/api/history"){if(!isAdmin(req))fail("管理者認証に失敗しました。",401);return json(res,200,readHistory());}
-        if(p==="/"||p==="/index.html"){res.writeHead(200,{"Content-Type":"text/html; charset=utf-8","Cache-Control":"no-cache"});return res.end(fs.readFileSync(path.join(__dirname,"public","index.html")));}
+        // AdSense runs only on the public entrance page; keep the studio's
+        // existing strict self-only script policy, including its admin form.
+        if(p==="/"){
+          const nonce=crypto.randomBytes(24).toString("base64");
+          const page=fs.readFileSync(path.join(__dirname,"public","home.html"),"utf8").replaceAll("__AD_NONCE__",nonce);
+          res.setHeader("Content-Security-Policy",`object-src 'none'; script-src 'nonce-${nonce}' 'strict-dynamic' 'unsafe-inline' 'unsafe-eval' https: http:; base-uri 'none'; frame-ancestors 'none'; form-action 'none'`);
+          res.writeHead(200,{"Content-Type":"text/html; charset=utf-8","Cache-Control":"no-store"});
+          return res.end(page);
+        }
+        if(p==="/studio"||p==="/studio/"||p==="/index.html"){res.writeHead(200,{"Content-Type":"text/html; charset=utf-8","Cache-Control":"no-cache"});return res.end(fs.readFileSync(path.join(__dirname,"public","index.html")));}
         if(["/app.js","/storage.js","/style.css"].includes(p)){
           res.writeHead(200,{"Content-Type":p.endsWith(".css")?"text/css; charset=utf-8":"application/javascript; charset=utf-8","Cache-Control":"no-cache"});
           return res.end(fs.readFileSync(path.join(__dirname,"public",p.slice(1))));
