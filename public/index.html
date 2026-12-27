@@ -24,7 +24,7 @@ $("bg").onchange=()=> $("bgCustom").classList.toggle("hidden",$("bg").value!=="�
 
 async function loadStudents(){
  try{
- const r=await fetch("/data/students.json"); const d=await r.json(); students=d.students||[];
+ const r=await fetch("/api/students"); const d=await r.json(); students=d.students||[];
  $("dbCount").textContent=`${students.length}名＋衣装違い`;
  const schools=[...new Set(students.map(s=>s.school))].sort();
  $("schoolFilter").innerHTML='<option value="">すべての学校</option>'+schools.map(x=>`<option>${x}</option>`).join("");
