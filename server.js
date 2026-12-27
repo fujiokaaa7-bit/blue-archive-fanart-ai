@@ -190,6 +190,12 @@ function createServer({env=process.env,fetcher=globalThis.fetch,recordHistory=tr
           return json(res,200,{images,proofs:images.map(signImage)});
         }finally{active--;}
       }
+     if (p === "/googled94fe73db535e61c.html") {
+  res.writeHead(200, {
+    "Content-Type": "text/plain; charset=utf-8"
+  });
+  return res.end("google-site-verification: googled94fe73db535e61c.html");
+}
       return json(res,404,{error:"ページが見つかりません。"});
     }catch(e){if(!res.headersSent)json(res,e.status||500,{error:e.status?e.message:"処理に失敗しました。時間をおいて再度お試しください。"});else res.end();if(!e.status)console.error("request failed",e.name);}
   });
